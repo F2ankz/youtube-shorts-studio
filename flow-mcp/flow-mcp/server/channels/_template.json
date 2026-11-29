@@ -1,0 +1,30 @@
+{
+  "id": "my-new-channel",
+  "name": "ชื่อช่อง",
+  "description": "ช่องนี้ทำคลิปแบบไหน (ไฟล์ที่ขึ้นต้นด้วย _ จะไม่ถูกโหลด ให้ copy แล้วเปลี่ยนชื่อ หรือสั่ง AI ผ่าน flow_channels save)",
+  "aspect_ratio": "9:16",
+  "image": { "count": 1 },
+  "video": {
+    "model": "Veo 3.1 - Lite [Lower Priority]",
+    "duration": 8,
+    "resolution": "720p",
+    "mode": "frames",
+    "count": 1
+  },
+  "scene_count": 3,
+  "continuity": "last_frame",
+  "max_credits_per_job": 0,
+  "fields": [
+    { "key": "topic", "label": "หัวข้อตอนนี้", "required": true, "max_length": 500 },
+    { "key": "character", "label": "ตัวละครหลัก", "required": false, "default": "a friendly Thai narrator in his 30s, casual shirt" },
+    { "key": "dialogue", "label": "บทพูด (1 บรรทัดต่อ 1 ฉาก)", "required": false }
+  ],
+  "scene_split": { "field": "dialogue" },
+  "templates": {
+    "image": "9:16 vertical cinematic still. {{character}} in a setting that fits the topic: {{topic}}. Natural light, photoreal, no text, no logos.",
+    "scene": "9:16 vertical video, scene {{scene_number}} of {{scene_count}}, continuing exactly from the Start Frame (same face, outfit, location, lighting).\nTopic: {{topic}}\nAction: {{scene_action}}\nDialogue (Thai, natural): {{scene_dialogue}}"
+  },
+  "style_suffix": "Cinematic color grade, shallow depth of field, clean natural audio, no subtitles, no on-screen text, no watermark.",
+  "avoid": "looking into the lens unless the action says so, morphing faces, extra fingers, text overlays",
+  "notes": "ตัวอย่างโครงสำหรับช่องใหม่"
+}

@@ -1,0 +1,64 @@
+# ==============================================================================
+# STRICT SECURITY: NEVER COMMIT API KEYS, OAUTH TOKENS, OR BROWSER SESSIONS
+# ==============================================================================
+.env
+.env.*
+!.env.example
+*token*.json
+*secret*.json
+*credential*.json
+*cookies*
+credentials/
+chrome-profile/
+flow-mcp/work/
+flow-mcp/outputs/
+*.pem
+*.key
+
+# ==============================================================================
+# NODE / PYTHON / REMOTION CACHES & TEMP DIRECTORIES
+# ==============================================================================
+**/node_modules/
+**/__pycache__/
+*.pyc
+.remotion/
+.remotion_temp/
+**/.remotion_temp/
+temp/
+**/temp/
+**/temp_*/
+forupremium/remotion_pro/build_bundle*/
+
+# ==============================================================================
+# HEAVY RENDERED MEDIA & REGENERABLE RAW WAVS
+# (Master audio is versioned cleanly in world_tales/public/audio_mp3/*.mp3
+#  and unpacked automatically by setup-studio / render_episode.mjs!)
+# ==============================================================================
+output/
+outputs/
+**/output/
+**/outputs/
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.avi
+*.wav
+world_tales/public/audio/
+world_tales/episodes/*_temp/
+world_tales/episodes/*_qa/
+
+# ==============================================================================
+# LEGACY / SCRATCH LOCAL FOLDERS (Keep studio codebases & skills clean & fast)
+# ==============================================================================
+assets/
+clutch/
+episodes/
+forupremium/episodes/
+forupremium/corporate_16x9/
+football_v4/ferrywill_originals_hd/
+football_v4/episodes/
+football_v4/human_vo/
+avatar_*.jpg
+banner_*.jpg
+posted_history.json

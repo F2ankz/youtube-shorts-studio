@@ -1,0 +1,798 @@
+{
+  "ep02_drinkware": [
+    {
+      "file": "premium-drinkware_01_WTBT-0001.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-drinkware_01_WTBT-0001.jpg",
+      "sku": "WTBT-0001",
+      "alt": "กระบอกน้ำพรีเมี่ยม รหัส WTBT-0001",
+      "cat": "premium-drinkware"
+    },
+    {
+      "file": "premium-drinkware_02_WTBT-0002.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-drinkware_02_WTBT-0002.jpg",
+      "sku": "WTBT-0002",
+      "alt": "กระบอกน้ำพรีเมี่ยม รหัส WTBT-0002",
+      "cat": "premium-drinkware"
+    },
+    {
+      "file": "premium-drinkware_03_WTBT-0003.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-drinkware_03_WTBT-0003.jpg",
+      "sku": "WTBT-0003",
+      "alt": "กระบอกน้ำพรีเมี่ยม รหัส WTBT-0003",
+      "cat": "premium-drinkware"
+    },
+    {
+      "file": "premium-drinkware_04_WTBT-0004.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-drinkware_04_WTBT-0004.jpg",
+      "sku": "WTBT-0004",
+      "alt": "กระบอกน้ำพรีเมี่ยม รหัส WTBT-0004",
+      "cat": "premium-drinkware"
+    },
+    {
+      "file": "premium-drinkware_05_WTBT-0005.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-drinkware_05_WTBT-0005.jpg",
+      "sku": "WTBT-0005",
+      "alt": "กระบอกน้ำพรีเมี่ยม รหัส WTBT-0005",
+      "cat": "premium-drinkware"
+    },
+    {
+      "file": "premium-drinkware_06_PREM-0006.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-drinkware_06_PREM-0006.jpg",
+      "sku": "PREM-0006",
+      "alt": "",
+      "cat": "premium-drinkware"
+    },
+    {
+      "file": "premium-drinkware_07_WTBT-0006.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-drinkware_07_WTBT-0006.jpg",
+      "sku": "WTBT-0006",
+      "alt": "กระบอกน้ำพรีเมี่ยม รหัส WTBT-0006",
+      "cat": "premium-drinkware"
+    },
+    {
+      "file": "premium-drinkware_08_PREM-0008.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-drinkware_08_PREM-0008.jpg",
+      "sku": "PREM-0008",
+      "alt": "",
+      "cat": "premium-drinkware"
+    },
+    {
+      "file": "premium-drinkware_09_WTBT-0007.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-drinkware_09_WTBT-0007.jpg",
+      "sku": "WTBT-0007",
+      "alt": "กระบอกน้ำพรีเมี่ยม รหัส WTBT-0007",
+      "cat": "premium-drinkware"
+    },
+    {
+      "file": "premium-drinkware_10_PREM-0010.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-drinkware_10_PREM-0010.jpg",
+      "sku": "PREM-0010",
+      "alt": "",
+      "cat": "premium-drinkware"
+    },
+    {
+      "file": "premium-drinkware_11_WTBT-0008.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-drinkware_11_WTBT-0008.jpg",
+      "sku": "WTBT-0008",
+      "alt": "กระบอกน้ำพรีเมี่ยม รหัส WTBT-0008",
+      "cat": "premium-drinkware"
+    },
+    {
+      "file": "premium-drinkware_12_PREM-0012.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-drinkware_12_PREM-0012.jpg",
+      "sku": "PREM-0012",
+      "alt": "",
+      "cat": "premium-drinkware"
+    }
+  ],
+  "ep03_tech_edc": [
+    {
+      "file": "premium-powerbank_01_PWRB-0001.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-powerbank_01_PWRB-0001.jpg",
+      "sku": "PWRB-0001",
+      "alt": "พาวเวอร์แบงค์แม่เหล็กไร้สาย MagSafe สีดำด้านบางเฉียบ รหัส PWRB-0001",
+      "cat": "premium-powerbank"
+    },
+    {
+      "file": "premium-powerbank_02_PWRB-0002.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-powerbank_02_PWRB-0002.jpg",
+      "sku": "PWRB-0002",
+      "alt": "พาวเวอร์แบงค์ไร้สาย MagSafe สีขาวมินิมอล รหัส PWRB-0002",
+      "cat": "premium-powerbank"
+    },
+    {
+      "file": "premium-powerbank_03_PWRB-0003.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-powerbank_03_PWRB-0003.jpg",
+      "sku": "PWRB-0003",
+      "alt": "พาวเวอร์แบงค์แม่เหล็ก MagSafe สีสเปซเกรย์และดำด้านบางเฉียบ รหัส PWRB-0003",
+      "cat": "premium-powerbank"
+    },
+    {
+      "file": "premium-powerbank_04_PWRB-0004.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-powerbank_04_PWRB-0004.jpg",
+      "sku": "PWRB-0004",
+      "alt": "พาวเวอร์แบงค์อะลูมิเนียมสีเงินโค้งมนพร้อมสายคล้อง รหัส PWRB-0004",
+      "cat": "premium-powerbank"
+    },
+    {
+      "file": "premium-powerbank_05_PWRB-0005.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-powerbank_05_PWRB-0005.jpg",
+      "sku": "PWRB-0005",
+      "alt": "พาวเวอร์แบงค์สีขาวพร้อมสายชาร์จในตัวและสายคล้องมือ รหัส PWRB-0005",
+      "cat": "premium-powerbank"
+    },
+    {
+      "file": "premium-powerbank_06_PWRB-0006.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-powerbank_06_PWRB-0006.jpg",
+      "sku": "PWRB-0006",
+      "alt": "พาวเวอร์แบงค์ 20,000mAh สีดำด้านจอ LED พร้อมสายในตัว รหัส PWRB-0006",
+      "cat": "premium-powerbank"
+    },
+    {
+      "file": "premium-powerbank_07_PWRB-0007.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-powerbank_07_PWRB-0007.jpg",
+      "sku": "PWRB-0007",
+      "alt": "พาวเวอร์แบงค์จอกระจกดิจิทัล 4 สี เขียว ขาว ม่วง ดำ รหัส PWRB-0007",
+      "cat": "premium-powerbank"
+    },
+    {
+      "file": "premium-powerbank_08_PWRB-0008.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-powerbank_08_PWRB-0008.jpg",
+      "sku": "PWRB-0008",
+      "alt": "พาวเวอร์แบงค์มินิแคปซูลสีเขียวมิ้นต์เสียบชาร์จตรงพกพา รหัส PWRB-0008",
+      "cat": "premium-powerbank"
+    },
+    {
+      "file": "premium-fans_01_FANP-0001.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-fans_01_FANP-0001.jpg",
+      "sku": "FANP-0001",
+      "alt": "พัดลมพกพาเทอร์โบความเร็วสูงสีดำด้าน ดีไซน์หรูกะทัดรัด รหัส FANP-0001",
+      "cat": "premium-fans"
+    },
+    {
+      "file": "premium-fans_02_FANP-0002.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-fans_02_FANP-0002.jpg",
+      "sku": "FANP-0002",
+      "alt": "พัดลมเทอร์โบแผ่นทำความเย็น Ice-Cooling สีขาวมินิมอล รหัส FANP-0002",
+      "cat": "premium-fans"
+    },
+    {
+      "file": "premium-fans_03_FANP-0003.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-fans_03_FANP-0003.jpg",
+      "sku": "FANP-0003",
+      "alt": "พัดลมพกพาพับตั้งโต๊ะได้พร้อมหน้าจอดิจิทัลสีขาว รหัส FANP-0003",
+      "cat": "premium-fans"
+    },
+    {
+      "file": "premium-fans_04_FANP-0004.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-fans_04_FANP-0004.jpg",
+      "sku": "FANP-0004",
+      "alt": "พัดลมพกพาพับด้ามได้สีดำด้าน ขนาดพอดีกระเป๋า รหัส FANP-0004",
+      "cat": "premium-fans"
+    },
+    {
+      "file": "premium-fans_05_FANP-0005.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-fans_05_FANP-0005.jpg",
+      "sku": "FANP-0005",
+      "alt": "พัดลมมือถือพร้อมฐานตั้งโต๊ะ 3 สีพาสเทล รหัส FANP-0005",
+      "cat": "premium-fans"
+    },
+    {
+      "file": "premium-fans_06_FANP-0006.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-fans_06_FANP-0006.jpg",
+      "sku": "FANP-0006",
+      "alt": "พัดลมมือถือมีห่วงแขวนคาราบิเนอร์ 4 สีพาสเทล รหัส FANP-0006",
+      "cat": "premium-fans"
+    },
+    {
+      "file": "multipurpose-cards_01_CARD-0002.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\multipurpose-cards_01_CARD-0002.jpg",
+      "sku": "CARD-0002",
+      "alt": "บัตรเครื่องมืออเนกประสงค์สแตนเลสพร้อมซองหนังสีดำพรีเมียม รหัส CARD-0002",
+      "cat": "multipurpose-cards"
+    },
+    {
+      "file": "multipurpose-cards_02_CARD-0001.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\multipurpose-cards_02_CARD-0001.jpg",
+      "sku": "CARD-0001",
+      "alt": "บัตรเครื่องมืออเนกประสงค์สแตนเลส 11-in-1 สีเงินและสีดำด้าน รหัส CARD-0001",
+      "cat": "multipurpose-cards"
+    },
+    {
+      "file": "multipurpose-cards_03_CARD-0003.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\multipurpose-cards_03_CARD-0003.jpg",
+      "sku": "CARD-0003",
+      "alt": "บัตรเครื่องมืออเนกประสงค์ 18-in-1 โลหะสีดำขนาดเท่าบัตรเครดิต รหัส CARD-0003",
+      "cat": "multipurpose-cards"
+    },
+    {
+      "file": "multipurpose-cards_04_CARD-0004.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\multipurpose-cards_04_CARD-0004.jpg",
+      "sku": "CARD-0004",
+      "alt": "การ์ดเครื่องมือพกพา EDC อะโนไดซ์ สีน้ำเงิน ดำ และแดง รหัส CARD-0004",
+      "cat": "multipurpose-cards"
+    },
+    {
+      "file": "multipurpose-cards_05_CARD-0005.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\multipurpose-cards_05_CARD-0005.jpg",
+      "sku": "CARD-0005",
+      "alt": "การ์ดเครื่องมือพกพา 18-in-1 สำหรับเปิดขวด ไขควง และวัดขนาด รหัส CARD-0005",
+      "cat": "multipurpose-cards"
+    },
+    {
+      "file": "multipurpose-cards_06_CARD-0006.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\multipurpose-cards_06_CARD-0006.jpg",
+      "sku": "CARD-0006",
+      "alt": "บัตรสมาร์ทการ์ด NFC โลหะสีดำด้าน ปัดลายพรีเมียม รหัส CARD-0006",
+      "cat": "multipurpose-cards"
+    }
+  ],
+  "ep04_umb_bag": [
+    {
+      "file": "umbrellas_01_UMBR-0001.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\umbrellas_01_UMBR-0001.jpg",
+      "sku": "UMBR-0001",
+      "alt": "ร่มพับสีเขียวมิ้นต์จากไดรฟ์ ForU",
+      "cat": "umbrellas"
+    },
+    {
+      "file": "umbrellas_02_UMBL-0001.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\umbrellas_02_UMBL-0001.jpg",
+      "sku": "UMBL-0001",
+      "alt": "ร่มพรีเมี่ยม รหัส UMBL-0001",
+      "cat": "umbrellas"
+    },
+    {
+      "file": "umbrellas_03_UMBL-0002.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\umbrellas_03_UMBL-0002.jpg",
+      "sku": "UMBL-0002",
+      "alt": "ร่มพรีเมี่ยม รหัส UMBL-0002",
+      "cat": "umbrellas"
+    },
+    {
+      "file": "umbrellas_04_UMBR-0004.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\umbrellas_04_UMBR-0004.jpg",
+      "sku": "UMBR-0004",
+      "alt": "",
+      "cat": "umbrellas"
+    },
+    {
+      "file": "umbrellas_05_UMBR-0005.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\umbrellas_05_UMBR-0005.jpg",
+      "sku": "UMBR-0005",
+      "alt": "",
+      "cat": "umbrellas"
+    },
+    {
+      "file": "umbrellas_06_UMBR-0006.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\umbrellas_06_UMBR-0006.jpg",
+      "sku": "UMBR-0006",
+      "alt": "",
+      "cat": "umbrellas"
+    },
+    {
+      "file": "umbrellas_07_UMBL-0003.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\umbrellas_07_UMBL-0003.jpg",
+      "sku": "UMBL-0003",
+      "alt": "ร่มพรีเมี่ยม รหัส UMBL-0003",
+      "cat": "umbrellas"
+    },
+    {
+      "file": "umbrellas_08_UMBR-0008.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\umbrellas_08_UMBR-0008.jpg",
+      "sku": "UMBR-0008",
+      "alt": "",
+      "cat": "umbrellas"
+    },
+    {
+      "file": "umbrellas_09_UMBR-0009.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\umbrellas_09_UMBR-0009.jpg",
+      "sku": "UMBR-0009",
+      "alt": "",
+      "cat": "umbrellas"
+    },
+    {
+      "file": "umbrellas_10_UMBR-0010.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\umbrellas_10_UMBR-0010.jpg",
+      "sku": "UMBR-0010",
+      "alt": "",
+      "cat": "umbrellas"
+    },
+    {
+      "file": "premium-bags_01_BGPM-0006.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-bags_01_BGPM-0006.jpg",
+      "sku": "BGPM-0006",
+      "alt": "กระเป๋าผ้าพรีเมี่ยม รหัส BGPM-0006",
+      "cat": "premium-bags"
+    },
+    {
+      "file": "premium-bags_02_BGPM-0001.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-bags_02_BGPM-0001.jpg",
+      "sku": "BGPM-0001",
+      "alt": "กระเป๋าผ้าพรีเมี่ยม รหัส BGPM-0001",
+      "cat": "premium-bags"
+    },
+    {
+      "file": "premium-bags_03_BGPM-0002.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-bags_03_BGPM-0002.jpg",
+      "sku": "BGPM-0002",
+      "alt": "กระเป๋าผ้าพรีเมี่ยม รหัส BGPM-0002",
+      "cat": "premium-bags"
+    },
+    {
+      "file": "premium-bags_04_BGPM-0003.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-bags_04_BGPM-0003.jpg",
+      "sku": "BGPM-0003",
+      "alt": "กระเป๋าผ้าพรีเมี่ยม รหัส BGPM-0003",
+      "cat": "premium-bags"
+    },
+    {
+      "file": "premium-bags_05_BGPM-0004.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-bags_05_BGPM-0004.jpg",
+      "sku": "BGPM-0004",
+      "alt": "กระเป๋าผ้าพรีเมี่ยม รหัส BGPM-0004",
+      "cat": "premium-bags"
+    },
+    {
+      "file": "premium-bags_06_BGPM-0005.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-bags_06_BGPM-0005.jpg",
+      "sku": "BGPM-0005",
+      "alt": "กระเป๋าผ้าพรีเมี่ยม รหัส BGPM-0005",
+      "cat": "premium-bags"
+    },
+    {
+      "file": "premium-bags_07_BGPM-0007.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-bags_07_BGPM-0007.jpg",
+      "sku": "BGPM-0007",
+      "alt": "กระเป๋าผ้าพรีเมี่ยม รหัส BGPM-0007",
+      "cat": "premium-bags"
+    },
+    {
+      "file": "premium-bags_08_BGPM-0008.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-bags_08_BGPM-0008.jpg",
+      "sku": "BGPM-0008",
+      "alt": "กระเป๋าผ้าพรีเมี่ยม รหัส BGPM-0008",
+      "cat": "premium-bags"
+    },
+    {
+      "file": "premium-bags_09_BGPM-0009.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-bags_09_BGPM-0009.jpg",
+      "sku": "BGPM-0009",
+      "alt": "กระเป๋าผ้าพรีเมี่ยม รหัส BGPM-0009",
+      "cat": "premium-bags"
+    },
+    {
+      "file": "premium-bags_10_BGPM-0010.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-bags_10_BGPM-0010.jpg",
+      "sku": "BGPM-0010",
+      "alt": "กระเป๋าผ้าพรีเมี่ยม รหัส BGPM-0010",
+      "cat": "premium-bags"
+    }
+  ],
+  "ep05_giftsets": [
+    {
+      "file": "gift-sets_01_GIFT-0001.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\gift-sets_01_GIFT-0001.jpg",
+      "sku": "GIFT-0001",
+      "alt": "เซตของขวัญองค์กรโทนเขียวจากไดรฟ์ ForU",
+      "cat": "gift-sets"
+    },
+    {
+      "file": "gift-sets_02_WORK-0020.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\gift-sets_02_WORK-0020.jpg",
+      "sku": "WORK-0020",
+      "alt": "ชุดเซตพรีเมียมสีน้ำเงิน สมุดโน้ตและปากกา พร้อมกล่องและถุงของขวัญ รหัส WORK-0020",
+      "cat": "gift-sets"
+    },
+    {
+      "file": "gift-sets_03_GIFT-0003.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\gift-sets_03_GIFT-0003.jpg",
+      "sku": "GIFT-0003",
+      "alt": "",
+      "cat": "gift-sets"
+    },
+    {
+      "file": "gift-sets_04_GIFT-0004.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\gift-sets_04_GIFT-0004.jpg",
+      "sku": "GIFT-0004",
+      "alt": "",
+      "cat": "gift-sets"
+    },
+    {
+      "file": "gift-sets_05_GIFT-0005.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\gift-sets_05_GIFT-0005.jpg",
+      "sku": "GIFT-0005",
+      "alt": "",
+      "cat": "gift-sets"
+    },
+    {
+      "file": "gift-sets_06_GIFT-0006.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\gift-sets_06_GIFT-0006.jpg",
+      "sku": "GIFT-0006",
+      "alt": "",
+      "cat": "gift-sets"
+    },
+    {
+      "file": "gift-sets_07_GIFT-0007.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\gift-sets_07_GIFT-0007.jpg",
+      "sku": "GIFT-0007",
+      "alt": "",
+      "cat": "gift-sets"
+    },
+    {
+      "file": "gift-sets_08_GIFT-0008.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\gift-sets_08_GIFT-0008.jpg",
+      "sku": "GIFT-0008",
+      "alt": "",
+      "cat": "gift-sets"
+    },
+    {
+      "file": "gift-sets_09_GIFT-0009.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\gift-sets_09_GIFT-0009.jpg",
+      "sku": "GIFT-0009",
+      "alt": "",
+      "cat": "gift-sets"
+    },
+    {
+      "file": "gift-sets_10_GIFT-0010.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\gift-sets_10_GIFT-0010.jpg",
+      "sku": "GIFT-0010",
+      "alt": "",
+      "cat": "gift-sets"
+    },
+    {
+      "file": "gift-sets_11_GIFT-0011.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\gift-sets_11_GIFT-0011.jpg",
+      "sku": "GIFT-0011",
+      "alt": "",
+      "cat": "gift-sets"
+    },
+    {
+      "file": "gift-sets_12_WORK-0019.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\gift-sets_12_WORK-0019.jpg",
+      "sku": "WORK-0019",
+      "alt": "กระเป๋าผ้าสปันบอนด์สีดำ สกรีนโลโก้สีขาว รหัส WORK-0019",
+      "cat": "gift-sets"
+    },
+    {
+      "file": "gift-sets_13_GIFT-0013.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\gift-sets_13_GIFT-0013.jpg",
+      "sku": "GIFT-0013",
+      "alt": "",
+      "cat": "gift-sets"
+    },
+    {
+      "file": "gift-sets_14_GIFT-0014.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\gift-sets_14_GIFT-0014.jpg",
+      "sku": "GIFT-0014",
+      "alt": "",
+      "cat": "gift-sets"
+    },
+    {
+      "file": "gift-sets_15_GIFT-0015.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\gift-sets_15_GIFT-0015.jpg",
+      "sku": "GIFT-0015",
+      "alt": "",
+      "cat": "gift-sets"
+    },
+    {
+      "file": "gift-sets_16_GIFT-0016.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\gift-sets_16_GIFT-0016.jpg",
+      "sku": "GIFT-0016",
+      "alt": "",
+      "cat": "gift-sets"
+    }
+  ],
+  "ep06_apparel_event": [
+    {
+      "file": "premium-apparel_01_APRL-0004.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-apparel_01_APRL-0004.jpg",
+      "sku": "APRL-0004",
+      "alt": "เสื้อยืดองค์กรผ้าคอตตอนโทนเอิร์ธโทน 5 สี รหัส APRL-0004",
+      "cat": "premium-apparel"
+    },
+    {
+      "file": "premium-apparel_02_APRL-0001.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-apparel_02_APRL-0001.jpg",
+      "sku": "APRL-0001",
+      "alt": "เสื้อโปโลสีขาวขลิบคอปกและแขนสไตล์ยูนิฟอร์มบริษัท รหัส APRL-0001",
+      "cat": "premium-apparel"
+    },
+    {
+      "file": "premium-apparel_03_APRL-0002.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-apparel_03_APRL-0002.jpg",
+      "sku": "APRL-0002",
+      "alt": "เสื้อโปโลองค์กรสีขาวคลีนสำหรับปักโลโก้บริษัท รหัส APRL-0002",
+      "cat": "premium-apparel"
+    },
+    {
+      "file": "premium-apparel_04_APRL-0003.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-apparel_04_APRL-0003.jpg",
+      "sku": "APRL-0003",
+      "alt": "เสื้อโปโลพิมพ์ลายซับลิเมชันโทนฟ้า-ขาวสำหรับทีมและกิจกรรม รหัส APRL-0003",
+      "cat": "premium-apparel"
+    },
+    {
+      "file": "premium-apparel_05_APRL-0005.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-apparel_05_APRL-0005.jpg",
+      "sku": "APRL-0005",
+      "alt": "เสื้อยืดคอกลมคอตตอนสีกรมท่าสำหรับสกรีนโลโก้กิจกรรม รหัส APRL-0005",
+      "cat": "premium-apparel"
+    },
+    {
+      "file": "premium-apparel_06_APRL-0006.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-apparel_06_APRL-0006.jpg",
+      "sku": "APRL-0006",
+      "alt": "เสื้อแจ็คเก็ตกันลมองค์กร 4 โทนสีสุภาพ รหัส APRL-0006",
+      "cat": "premium-apparel"
+    },
+    {
+      "file": "premium-apparel_07_APRL-0007.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-apparel_07_APRL-0007.jpg",
+      "sku": "APRL-0007",
+      "alt": "เสื้อแจ็คเก็ตกันน้ำเอาท์ดอร์องค์กร สีแดง น้ำเงิน และดำ รหัส APRL-0007",
+      "cat": "premium-apparel"
+    },
+    {
+      "file": "premium-apparel_08_APRL-0008.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-apparel_08_APRL-0008.jpg",
+      "sku": "APRL-0008",
+      "alt": "หมวกแก๊ปผ้าฟอกสีเทาเข้มมินิมอลสำหรับปักโลโก้ รหัส APRL-0008",
+      "cat": "premium-apparel"
+    },
+    {
+      "file": "premium-apparel_09_APRL-0009.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-apparel_09_APRL-0009.jpg",
+      "sku": "APRL-0009",
+      "alt": "หมวกแก๊ปผ้าคอตตอนโทนครีม-น้ำตาล-เทา สไตล์มินิมอล รหัส APRL-0009",
+      "cat": "premium-apparel"
+    },
+    {
+      "file": "premium-apparel_10_APRL-0010.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-apparel_10_APRL-0010.jpg",
+      "sku": "APRL-0010",
+      "alt": "หมวกบัคเก็ตผ้าฝ้ายสีเทาอมน้ำเงินปักโลโก้ รหัส APRL-0010",
+      "cat": "premium-apparel"
+    },
+    {
+      "file": "premium-apparel_11_APRL-0011.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-apparel_11_APRL-0011.jpg",
+      "sku": "APRL-0011",
+      "alt": "ผ้ากันเปื้อนแคนวาสสีกากีพร้อมกระเป๋าหน้าปักโลโก้ รหัส APRL-0011",
+      "cat": "premium-apparel"
+    },
+    {
+      "file": "premium-apparel_12_APRL-0012.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-apparel_12_APRL-0012.jpg",
+      "sku": "APRL-0012",
+      "alt": "พวงกุญแจโลหะสีเงินขัดเงาผสมหนังลายเกรนสีดำ รหัส APRL-0012",
+      "cat": "premium-apparel"
+    },
+    {
+      "file": "premium-apparel_13_APRL-0013.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-apparel_13_APRL-0013.jpg",
+      "sku": "APRL-0013",
+      "alt": "พวงกุญแจหนังสีน้ำตาลเข้มพร้อมแผ่นโลหะเลเซอร์โลโก้ รหัส APRL-0013",
+      "cat": "premium-apparel"
+    },
+    {
+      "file": "premium-apparel_14_APRL-0014.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-apparel_14_APRL-0014.jpg",
+      "sku": "APRL-0014",
+      "alt": "พวงกุญแจหนังสีมัสตาร์ดและห่วงโลหะพรีเมียมสำหรับกุญแจรถ รหัส APRL-0014",
+      "cat": "premium-apparel"
+    },
+    {
+      "file": "multipurpose-cards_01_CARD-0002.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\multipurpose-cards_01_CARD-0002.jpg",
+      "sku": "CARD-0002",
+      "alt": "บัตรเครื่องมืออเนกประสงค์สแตนเลสพร้อมซองหนังสีดำพรีเมียม รหัส CARD-0002",
+      "cat": "multipurpose-cards"
+    },
+    {
+      "file": "multipurpose-cards_02_CARD-0001.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\multipurpose-cards_02_CARD-0001.jpg",
+      "sku": "CARD-0001",
+      "alt": "บัตรเครื่องมืออเนกประสงค์สแตนเลส 11-in-1 สีเงินและสีดำด้าน รหัส CARD-0001",
+      "cat": "multipurpose-cards"
+    },
+    {
+      "file": "multipurpose-cards_03_CARD-0003.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\multipurpose-cards_03_CARD-0003.jpg",
+      "sku": "CARD-0003",
+      "alt": "บัตรเครื่องมืออเนกประสงค์ 18-in-1 โลหะสีดำขนาดเท่าบัตรเครดิต รหัส CARD-0003",
+      "cat": "multipurpose-cards"
+    },
+    {
+      "file": "multipurpose-cards_04_CARD-0004.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\multipurpose-cards_04_CARD-0004.jpg",
+      "sku": "CARD-0004",
+      "alt": "การ์ดเครื่องมือพกพา EDC อะโนไดซ์ สีน้ำเงิน ดำ และแดง รหัส CARD-0004",
+      "cat": "multipurpose-cards"
+    },
+    {
+      "file": "multipurpose-cards_05_CARD-0005.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\multipurpose-cards_05_CARD-0005.jpg",
+      "sku": "CARD-0005",
+      "alt": "การ์ดเครื่องมือพกพา 18-in-1 สำหรับเปิดขวด ไขควง และวัดขนาด รหัส CARD-0005",
+      "cat": "multipurpose-cards"
+    },
+    {
+      "file": "multipurpose-cards_06_CARD-0006.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\multipurpose-cards_06_CARD-0006.jpg",
+      "sku": "CARD-0006",
+      "alt": "บัตรสมาร์ทการ์ด NFC โลหะสีดำด้าน ปัดลายพรีเมียม รหัส CARD-0006",
+      "cat": "multipurpose-cards"
+    }
+  ],
+  "ep07_cart_blanket_life": [
+    {
+      "file": "foldable-carts_01_CART-0001.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\foldable-carts_01_CART-0001.jpg",
+      "sku": "CART-0001",
+      "alt": "รถเข็นจ่ายตลาดพับได้สีดำด้านสไตล์โมเดิร์น คันชักปรับระดับ รหัส CART-0001",
+      "cat": "foldable-carts"
+    },
+    {
+      "file": "foldable-carts_02_CART-0002.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\foldable-carts_02_CART-0002.jpg",
+      "sku": "CART-0002",
+      "alt": "รถเข็นกล่องพับได้สีเขียวมิ้นต์ เลือกได้ 4 ล้อ และ 8 ล้อขึ้นบันได รหัส CART-0002",
+      "cat": "foldable-carts"
+    },
+    {
+      "file": "foldable-carts_03_CART-0003.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\foldable-carts_03_CART-0003.jpg",
+      "sku": "CART-0003",
+      "alt": "รถเข็นจ่ายตลาดพับได้สีชมพูพาสเทล 8 ล้อขึ้นบันไดมีฝาปิด รหัส CART-0003",
+      "cat": "foldable-carts"
+    },
+    {
+      "file": "foldable-carts_04_CART-0004.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\foldable-carts_04_CART-0004.jpg",
+      "sku": "CART-0004",
+      "alt": "รถเข็นจ่ายตลาดพับได้สีขาวมินิมอล 4 ล้อหมุน 360 องศา รหัส CART-0004",
+      "cat": "foldable-carts"
+    },
+    {
+      "file": "foldable-carts_05_CART-0005.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\foldable-carts_05_CART-0005.jpg",
+      "sku": "CART-0005",
+      "alt": "รถเข็นกล่องพับได้ทูโทนแดง-ดำ มีฝาปิดและคันชักอะลูมิเนียม รหัส CART-0005",
+      "cat": "foldable-carts"
+    },
+    {
+      "file": "foldable-carts_06_CART-0006.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\foldable-carts_06_CART-0006.jpg",
+      "sku": "CART-0006",
+      "alt": "รถเข็นกล่องพับได้สีดำฝาลายตาราง พร้อมล้อหมุนล็อคได้ รหัส CART-0006",
+      "cat": "foldable-carts"
+    },
+    {
+      "file": "foldable-carts_07_CART-0007.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\foldable-carts_07_CART-0007.jpg",
+      "sku": "CART-0007",
+      "alt": "รถเข็นกล่องพับได้ฝาปิดสีชมพู-เขียว พับแบนเก็บในท้ายรถ รหัส CART-0007",
+      "cat": "foldable-carts"
+    },
+    {
+      "file": "foldable-carts_08_CART-0008.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\foldable-carts_08_CART-0008.jpg",
+      "sku": "CART-0008",
+      "alt": "รถเข็นจ่ายตลาดพับได้ 2 ชั้น พร้อมตะกร้าถอดได้ 2 ใบ รหัส CART-0008",
+      "cat": "foldable-carts"
+    },
+    {
+      "file": "premium-blankets_01_BLNK-0001.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-blankets_01_BLNK-0001.jpg",
+      "sku": "BLNK-0001",
+      "alt": "ชุดผ้าห่มฟลีซโทนเอิร์ธโทน ม้วนคาดริบบิ้นสกรีนโลโก้ รหัส BLNK-0001",
+      "cat": "premium-blankets"
+    },
+    {
+      "file": "premium-blankets_02_BLNK-0002.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-blankets_02_BLNK-0002.jpg",
+      "sku": "BLNK-0002",
+      "alt": "ผ้าห่มขนนุ่มพรีเมียมสีกรมท่า พับผูกริบบิ้นพร้อมป้ายแบรนด์ รหัส BLNK-0002",
+      "cat": "premium-blankets"
+    },
+    {
+      "file": "premium-blankets_03_BLNK-0003.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-blankets_03_BLNK-0003.jpg",
+      "sku": "BLNK-0003",
+      "alt": "ผ้าห่มนาโนสีเขียวมรกต พับคาดสายแบรนด์องค์กร รหัส BLNK-0003",
+      "cat": "premium-blankets"
+    },
+    {
+      "file": "premium-blankets_04_BLNK-0004.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-blankets_04_BLNK-0004.jpg",
+      "sku": "BLNK-0004",
+      "alt": "ผ้าห่มร่องลูกฟูกสีเทาควันบุหรี่ คาดริบบิ้นป้ายโลโก้ รหัส BLNK-0004",
+      "cat": "premium-blankets"
+    },
+    {
+      "file": "premium-blankets_05_BLNK-0005.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-blankets_05_BLNK-0005.jpg",
+      "sku": "BLNK-0005",
+      "alt": "ผ้าห่มขนนุ่มลายลูกฟูกสีครีมมุก พร้อมสายคาดโลโก้ รหัส BLNK-0005",
+      "cat": "premium-blankets"
+    },
+    {
+      "file": "premium-blankets_06_BLNK-0006.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-blankets_06_BLNK-0006.jpg",
+      "sku": "BLNK-0006",
+      "alt": "ผ้าห่มเชอร์ปาสองชั้นสีชาร์โคล บุขนแกะเทียมด้านใน รหัส BLNK-0006",
+      "cat": "premium-blankets"
+    },
+    {
+      "file": "premium-blankets_07_BLNK-0007.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-blankets_07_BLNK-0007.jpg",
+      "sku": "BLNK-0007",
+      "alt": "ผ้าห่มถักนิตติ้งสีครีมออฟไวท์แต่งพู่สไตล์มินิมอล รหัส BLNK-0007",
+      "cat": "premium-blankets"
+    },
+    {
+      "file": "premium-blankets_08_BLNK-0008.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-blankets_08_BLNK-0008.jpg",
+      "sku": "BLNK-0008",
+      "alt": "ผ้าห่มลายทอเฮอร์ริงโบนสีเบจแต่งพู่สำหรับโซฟาและออฟฟิศ รหัส BLNK-0008",
+      "cat": "premium-blankets"
+    },
+    {
+      "file": "premium-lifestyle_01_LIFE-0007.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-lifestyle_01_LIFE-0007.jpg",
+      "sku": "LIFE-0007",
+      "alt": "ชุดกิฟต์เซ็ตอโรม่าและก้านไม้หอมกล่องสีดำด้านผู้บริหาร รหัส LIFE-0007",
+      "cat": "premium-lifestyle"
+    },
+    {
+      "file": "premium-lifestyle_02_LIFE-0001.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-lifestyle_02_LIFE-0001.jpg",
+      "sku": "LIFE-0001",
+      "alt": "ชุดกล่องข้าวเบนโตะฟางข้าวสาลีสีมิ้นต์พร้อมช้อนส้อม รหัส LIFE-0001",
+      "cat": "premium-lifestyle"
+    },
+    {
+      "file": "premium-lifestyle_03_LIFE-0002.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-lifestyle_03_LIFE-0002.jpg",
+      "sku": "LIFE-0002",
+      "alt": "กล่องอาหารกลางวัน 2 ชั้นโทนสีเอิร์ธโทน พร้อมช้อนส้อม รหัส LIFE-0002",
+      "cat": "premium-lifestyle"
+    },
+    {
+      "file": "premium-lifestyle_04_LIFE-0003.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-lifestyle_04_LIFE-0003.jpg",
+      "sku": "LIFE-0003",
+      "alt": "ปิ่นโตเก็บอุณหภูมิสแตนเลสสีครีมมินิมอลพร้อมหูหิ้ว รหัส LIFE-0003",
+      "cat": "premium-lifestyle"
+    },
+    {
+      "file": "premium-lifestyle_05_LIFE-0004.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-lifestyle_05_LIFE-0004.jpg",
+      "sku": "LIFE-0004",
+      "alt": "ชุดช้อนส้อมตะเกียบและหลอดไม้ไผ่พกพาพร้อมซองผ้า รหัส LIFE-0004",
+      "cat": "premium-lifestyle"
+    },
+    {
+      "file": "premium-lifestyle_06_LIFE-0005.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-lifestyle_06_LIFE-0005.jpg",
+      "sku": "LIFE-0005",
+      "alt": "เซตแก้วเซรามิกพร้อมจานรองและช้อนทองในกล่องของขวัญ รหัส LIFE-0005",
+      "cat": "premium-lifestyle"
+    },
+    {
+      "file": "premium-lifestyle_07_LIFE-0006.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-lifestyle_07_LIFE-0006.jpg",
+      "sku": "LIFE-0006",
+      "alt": "เซตแก้วเซรามิกพร้อมแผ่นอุ่นแก้วอัตโนมัติในกล่องของขวัญ รหัส LIFE-0006",
+      "cat": "premium-lifestyle"
+    },
+    {
+      "file": "premium-lifestyle_08_LIFE-0008.jpg",
+      "path": "D:\\youtube short\\forupremium\\branding\\series_skus\\premium-lifestyle_08_LIFE-0008.jpg",
+      "sku": "LIFE-0008",
+      "alt": "ชุดก้านไม้หอมอโรม่าพรีเมียมสีขาว-ทองพร้อมกล่องของขวัญ รหัส LIFE-0008",
+      "cat": "premium-lifestyle"
+    }
+  ]
+}

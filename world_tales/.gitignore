@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+youtube_channel_token.json
+*secret*.json
+node_modules/
+__pycache__/
+.remotion_temp/
+output/
+public/audio/
+episodes/*_temp/
+episodes/*_qa/
+*.mp4
+*.wav

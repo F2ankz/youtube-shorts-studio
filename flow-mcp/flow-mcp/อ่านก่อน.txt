@@ -1,0 +1,31 @@
+Flow MCP + skill (สำหรับ Claude Code บน Windows)
+
+ต้องมีก่อน
+  - Windows 10/11 + Google Chrome
+  - Node.js 20 ขึ้นไป        https://nodejs.org
+  - Claude Code              https://claude.com/claude-code
+  - ffmpeg (ใช้ตอนต่อคลิป/ดึงเฟรมสุดท้าย)  พิมพ์ใน Terminal:  winget install Gyan.FFmpeg
+  - บัญชี Google ที่ใช้ Flow ได้ (labs.google/fx/tools/flow)
+
+ติดตั้ง (ครั้งเดียว)
+  1. แตกไฟล์ zip ไว้ที่ไหนก็ได้ แต่ห้ามย้ายโฟลเดอร์ทีหลัง (ถ้าย้ายต้องรัน install ใหม่)
+  2. คลิกขวาที่โฟลเดอร์ > Open in Terminal แล้วพิมพ์
+       powershell -ExecutionPolicy Bypass -File install.ps1
+  3. ปิดแล้วเปิด Claude Code ใหม่
+  4. สั่ง Claude ว่า "เปิด flow session"
+     Chrome จะเปิดหน้า Flow ขึ้นมา ให้ล็อกอิน Google ด้วยตัวเอง (ล็อกอินครั้งเดียว ระบบจำไว้ให้)
+
+ใช้งาน
+  - "ทำภาพแมวนั่งบนหลังคา 9:16 ใน Flow"
+  - "ทำวิดีโอ Veo 8 วิจากภาพนี้"
+  - "สร้างโปรไฟล์ช่องของผม แล้วทำตอนละ 3 ฉาก"
+  Claude จะบอกก่อนทุกครั้งว่างานไหนเสียเครดิตเท่าไหร่ ถ้าเรายังไม่ตอบตกลง มันจะไม่กดสร้าง
+  ถ้าเป็นโมเดล Lower Priority จะไม่เสียเครดิต
+
+ไฟล์อยู่ที่ไหน
+  งานที่เสร็จแล้ว   %USERPROFILE%\flow-mcp\outputs
+  โปรไฟล์ช่อง        %USERPROFILE%\flow-mcp\channels
+
+ถอนการติดตั้ง
+  claude mcp remove flow --scope user
+  แล้วลบโฟลเดอร์ %USERPROFILE%\flow-mcp กับ %USERPROFILE%\.claude\skills\flow-mcp

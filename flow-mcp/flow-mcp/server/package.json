@@ -1,0 +1,32 @@
+{
+  "name": "flow-ultra-mcp",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Local, on-demand MCP server for a personal Google Flow Ultra workflow.",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "check": "tsc --noEmit",
+    "smoke": "node scripts/smoke.mjs",
+    "migrate-channels": "node scripts/migrate-channels.mjs",
+    "session-check": "node scripts/session-check.mjs",
+    "prepare-check": "node scripts/prepare-check.mjs",
+    "episode-prepare-check": "node scripts/episode-prepare-check.mjs",
+    "scene-prepare-check": "node scripts/scene-prepare-check.mjs",
+    "demo-episode": "node scripts/demo-episode.mjs",
+    "session-cycle": "node scripts/session-cycle.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "playwright-core": "^1.58.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.11",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

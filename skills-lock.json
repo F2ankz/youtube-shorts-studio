@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "skills": {
+    "media-use": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "skillPath": "skills/media-use/SKILL.md",
+      "computedHash": "5252f8ba22807964442ead010c694f41b363a9cedd4cbd77190e1c5462eedd5e"
+    },
+    "text-to-speech": {
+      "source": "elevenlabs/skills",
+      "sourceType": "github",
+      "skillPath": "text-to-speech/SKILL.md",
+      "computedHash": "8c3d7e7a98cb7d0f5da1df85d62b0c2f6523559a2cd987ff9ef3ec1dd8df81d1"
+    },
+    "video-editing": {
+      "source": "affaan-m/ecc",
+      "sourceType": "github",
+      "skillPath": "skills/video-editing/SKILL.md",
+      "computedHash": "021c5b9207697949a1a40c936617793e3db0cb03904f3c3388e153337c290da1"
+    }
+  }
+}

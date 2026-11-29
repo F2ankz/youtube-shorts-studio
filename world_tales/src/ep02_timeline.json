@@ -1,0 +1,721 @@
+{
+  "episodeId": "ep02_louisiana_purchase",
+  "title": "สหรัฐฯ ซื้อหลุยเซียนาได้ยังไง? ดีล 15 ล้านดอลลาร์ของนโปเลียน!",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalSeconds": 125.333,
+  "totalFrames": 3760,
+  "scenes": [
+    {
+      "id": "beat_01",
+      "scene": "shot_01_voyage",
+      "start": 0.14,
+      "voEnd": 6.506,
+      "end": 6.666,
+      "startFrame": 0,
+      "endFrame": 200,
+      "durationInFrames": 200,
+      "subs": [
+        {
+          "text": "สหรัฐอเมริกา ส่งนักการทูต 2 คน",
+          "start": 0.14,
+          "end": 2.561,
+          "startFrame": 4,
+          "endFrame": 77
+        },
+        {
+          "text": "ล่องเรือข้ามไปยังฝรั่งเศส",
+          "start": 2.561,
+          "end": 4.802,
+          "startFrame": 77,
+          "endFrame": 144
+        },
+        {
+          "text": "เพื่อเข้าพบนโปเลียน",
+          "start": 4.802,
+          "end": 6.566,
+          "startFrame": 144,
+          "endFrame": 197
+        }
+      ]
+    },
+    {
+      "id": "beat_02",
+      "scene": "shot_02_chalkboard_hook",
+      "start": 6.666,
+      "voEnd": 14.883,
+      "end": 15.123,
+      "startFrame": 200,
+      "endFrame": 454,
+      "durationInFrames": 254,
+      "subs": [
+        {
+          "text": "และยื่นข้อเสนอขอซื้อ แค่เมืองเดียว!",
+          "start": 6.666,
+          "end": 9.378,
+          "startFrame": 200,
+          "endFrame": 281
+        },
+        {
+          "text": "แต่ไปๆ มาๆ กลับได้ดินแดน",
+          "start": 9.378,
+          "end": 11.185,
+          "startFrame": 281,
+          "endFrame": 336
+        },
+        {
+          "text": "หลุยเซียนาทั้งหมดมาครอง",
+          "start": 11.185,
+          "end": 13.075,
+          "startFrame": 336,
+          "endFrame": 392
+        },
+        {
+          "text": "ในราคาที่แทบไม่ต่างกัน!",
+          "start": 13.075,
+          "end": 14.943,
+          "startFrame": 392,
+          "endFrame": 448
+        }
+      ]
+    },
+    {
+      "id": "beat_03",
+      "scene": "shot_03_rewind_1802",
+      "start": 15.123,
+      "voEnd": 30.204,
+      "end": 30.404,
+      "startFrame": 454,
+      "endFrame": 912,
+      "durationInFrames": 458,
+      "subs": [
+        {
+          "text": "แต่เรามาย้อนดูจุดเริ่มต้น",
+          "start": 15.123,
+          "end": 17.816,
+          "startFrame": 454,
+          "endFrame": 534
+        },
+        {
+          "text": "ค.ศ. 1802 • อังกฤษและฝรั่งเศสสงบศึก",
+          "start": 17.816,
+          "end": 20.94,
+          "startFrame": 534,
+          "endFrame": 628
+        },
+        {
+          "text": "หลังทำสงครามกันมาหลายปี",
+          "start": 20.94,
+          "end": 23.418,
+          "startFrame": 628,
+          "endFrame": 703
+        },
+        {
+          "text": "แต่ทั้งคู่รู้ดีว่าเป็นแค่พักรบสั้นๆ",
+          "start": 23.418,
+          "end": 27.188,
+          "startFrame": 703,
+          "endFrame": 816
+        },
+        {
+          "text": "ก่อนสงครามรอบใหม่จะเริ่มขึ้น!",
+          "start": 27.188,
+          "end": 30.264,
+          "startFrame": 816,
+          "endFrame": 908
+        }
+      ]
+    },
+    {
+      "id": "beat_04",
+      "scene": "shot_04_baguette_plan",
+      "start": 30.404,
+      "voEnd": 41.644,
+      "end": 41.844,
+      "startFrame": 912,
+      "endFrame": 1255,
+      "durationInFrames": 343,
+      "subs": [
+        {
+          "text": "นโปเลียนครองดินแดนกว้างใหญ่",
+          "start": 30.404,
+          "end": 33.189,
+          "startFrame": 912,
+          "endFrame": 996
+        },
+        {
+          "text": "ในอเมริกาเหนือ ที่ชื่อว่า หลุยเซียนา",
+          "start": 33.189,
+          "end": 36.695,
+          "startFrame": 996,
+          "endFrame": 1101
+        },
+        {
+          "text": "และมีแผนฟื้นฟูจักรวรรดิฝรั่งเศส",
+          "start": 36.695,
+          "end": 39.891,
+          "startFrame": 1101,
+          "endFrame": 1197
+        },
+        {
+          "text": "ขึ้นในทวีปอเมริกา!",
+          "start": 39.891,
+          "end": 41.704,
+          "startFrame": 1197,
+          "endFrame": 1251
+        }
+      ]
+    },
+    {
+      "id": "beat_05",
+      "scene": "shot_05_haiti_money_machine",
+      "start": 41.844,
+      "voEnd": 56.773,
+      "end": 56.993,
+      "startFrame": 1255,
+      "endFrame": 1710,
+      "durationInFrames": 455,
+      "subs": [
+        {
+          "text": "และกุญแจสำคัญของแผนนี้",
+          "start": 41.844,
+          "end": 44.332,
+          "startFrame": 1255,
+          "endFrame": 1330
+        },
+        {
+          "text": "คือเกาะ แซ็ง-โดแม็ง (เฮติปัจจุบัน)",
+          "start": 44.332,
+          "end": 47.612,
+          "startFrame": 1330,
+          "endFrame": 1428
+        },
+        {
+          "text": "มันคือเครื่องปั๊มเงินชั้นดี!",
+          "start": 47.612,
+          "end": 50.666,
+          "startFrame": 1428,
+          "endFrame": 1520
+        },
+        {
+          "text": "จากไร่น้ำตาลและกาแฟขนาดมหึมา",
+          "start": 50.666,
+          "end": 53.832,
+          "startFrame": 1520,
+          "endFrame": 1615
+        },
+        {
+          "text": "ด้วยแรงงานหลายแสนคน... แบบฟรีๆ",
+          "start": 53.832,
+          "end": 56.833,
+          "startFrame": 1615,
+          "endFrame": 1705
+        }
+      ]
+    },
+    {
+      "id": "beat_06",
+      "scene": "shot_06_plantation_revolt",
+      "start": 56.993,
+      "voEnd": 65.906,
+      "end": 66.106,
+      "startFrame": 1710,
+      "endFrame": 1983,
+      "durationInFrames": 273,
+      "subs": [
+        {
+          "text": "ใช่ครับ... ระบบทาส",
+          "start": 56.993,
+          "end": 58.635,
+          "startFrame": 1710,
+          "endFrame": 1759
+        },
+        {
+          "text": "แต่พวกเขาทนไม่ไหว ลุกฮือปฏิวัติ!",
+          "start": 58.635,
+          "end": 62.153,
+          "startFrame": 1759,
+          "endFrame": 1865
+        },
+        {
+          "text": "จนฝรั่งเศสเสียการควบคุมเกาะนี้ไป",
+          "start": 62.153,
+          "end": 65.966,
+          "startFrame": 1865,
+          "endFrame": 1979
+        }
+      ]
+    },
+    {
+      "id": "beat_07",
+      "scene": "shot_07_yellow_fever",
+      "start": 66.106,
+      "voEnd": 82.014,
+      "end": 82.234,
+      "startFrame": 1983,
+      "endFrame": 2467,
+      "durationInFrames": 484,
+      "subs": [
+        {
+          "text": "นโปเลียนจึงส่งกองทัพเรือไปยึดเกาะคืน",
+          "start": 66.106,
+          "end": 69.801,
+          "startFrame": 1983,
+          "endFrame": 2094
+        },
+        {
+          "text": "ช่วงแรกฝรั่งเศสเหมือนจะทำสำเร็จ",
+          "start": 69.801,
+          "end": 72.982,
+          "startFrame": 2094,
+          "endFrame": 2189
+        },
+        {
+          "text": "แต่แล้ว โรคไข้เหลือง ก็ระบาดหนัก!",
+          "start": 72.982,
+          "end": 76.061,
+          "startFrame": 2189,
+          "endFrame": 2282
+        },
+        {
+          "text": "จนฝรั่งเศสเสียเฮติไปตลอดกาล",
+          "start": 76.061,
+          "end": 78.832,
+          "startFrame": 2282,
+          "endFrame": 2365
+        },
+        {
+          "text": "ทำให้หลุยเซียนาไร้ประโยชน์ทันที",
+          "start": 78.832,
+          "end": 82.074,
+          "startFrame": 2365,
+          "endFrame": 2462
+        }
+      ]
+    },
+    {
+      "id": "beat_08",
+      "scene": "shot_08_mississippi_jefferson",
+      "start": 82.234,
+      "voEnd": 97.878,
+      "end": 98.078,
+      "startFrame": 2467,
+      "endFrame": 2942,
+      "durationInFrames": 475,
+      "subs": [
+        {
+          "text": "ในเวลาเดียวกัน พรมแดนสหรัฐฯ",
+          "start": 82.234,
+          "end": 84.808,
+          "startFrame": 2467,
+          "endFrame": 2544
+        },
+        {
+          "text": "ทอดยาวตามแม่น้ำมิสซิสซิปปี",
+          "start": 84.808,
+          "end": 87.382,
+          "startFrame": 2544,
+          "endFrame": 2621
+        },
+        {
+          "text": "เส้นทางขนสินค้าผ่านเมือง นิวออร์ลีนส์",
+          "start": 87.382,
+          "end": 90.947,
+          "startFrame": 2621,
+          "endFrame": 2728
+        },
+        {
+          "text": "ปี 1803 ประธานาธิบดี โทมัส เจฟเฟอร์สัน",
+          "start": 90.947,
+          "end": 94.313,
+          "startFrame": 2728,
+          "endFrame": 2829
+        },
+        {
+          "text": "จึงส่งทูตไปขอซื้อในราคา 10 ล้านดอลลาร์",
+          "start": 94.313,
+          "end": 97.938,
+          "startFrame": 2829,
+          "endFrame": 2938
+        }
+      ]
+    },
+    {
+      "id": "beat_09",
+      "scene": "shot_09_wallet_bat_15m",
+      "start": 98.078,
+      "voEnd": 112.133,
+      "end": 112.333,
+      "startFrame": 2942,
+      "endFrame": 3370,
+      "durationInFrames": 428,
+      "subs": [
+        {
+          "text": "สงครามกับอังกฤษกำลังจะเริ่ม นโปเลียนร้อนเงิน!",
+          "start": 98.078,
+          "end": 102.952,
+          "startFrame": 2942,
+          "endFrame": 3089
+        },
+        {
+          "text": "แถมหลุยเซียนาก็ไกลเกินจะปกป้องไหว",
+          "start": 102.952,
+          "end": 106.692,
+          "startFrame": 3089,
+          "endFrame": 3201
+        },
+        {
+          "text": "เขาจึงเสนอขายดินแดนทั้งหมด",
+          "start": 106.692,
+          "end": 109.639,
+          "startFrame": 3201,
+          "endFrame": 3289
+        },
+        {
+          "text": "ในราคาแค่ 15 ล้านดอลลาร์!",
+          "start": 109.639,
+          "end": 112.193,
+          "startFrame": 3289,
+          "endFrame": 3366
+        }
+      ]
+    },
+    {
+      "id": "beat_10",
+      "scene": "shot_10_sold_4cents",
+      "start": 112.333,
+      "voEnd": 124.888,
+      "end": 125.338,
+      "startFrame": 3370,
+      "endFrame": 3760,
+      "durationInFrames": 390,
+      "subs": [
+        {
+          "text": "แม้ทูตทั้งสองไม่มีอำนาจทำดีลใหญ่ขนาดนั้น",
+          "start": 112.333,
+          "end": 115.796,
+          "startFrame": 3370,
+          "endFrame": 3474
+        },
+        {
+          "text": "แต่นี่คือโอกาสครั้งเดียวในชีวิต จึงตกลงทันที!",
+          "start": 115.796,
+          "end": 119.52,
+          "startFrame": 3474,
+          "endFrame": 3586
+        },
+        {
+          "text": "ขยายขนาดสหรัฐฯ เกือบ 2 เท่าในวันเดียว",
+          "start": 119.52,
+          "end": 122.464,
+          "startFrame": 3586,
+          "endFrame": 3674
+        },
+        {
+          "text": "ตกเอเคอร์ละแค่ 4 เซนต์เท่านั้น!",
+          "start": 122.464,
+          "end": 124.948,
+          "startFrame": 3674,
+          "endFrame": 3748
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "text": "สหรัฐอเมริกา ส่งนักการทูต 2 คน",
+      "start": 0.14,
+      "end": 2.561,
+      "startFrame": 4,
+      "endFrame": 77
+    },
+    {
+      "text": "ล่องเรือข้ามไปยังฝรั่งเศส",
+      "start": 2.561,
+      "end": 4.802,
+      "startFrame": 77,
+      "endFrame": 144
+    },
+    {
+      "text": "เพื่อเข้าพบนโปเลียน",
+      "start": 4.802,
+      "end": 6.566,
+      "startFrame": 144,
+      "endFrame": 197
+    },
+    {
+      "text": "และยื่นข้อเสนอขอซื้อ แค่เมืองเดียว!",
+      "start": 6.666,
+      "end": 9.378,
+      "startFrame": 200,
+      "endFrame": 281
+    },
+    {
+      "text": "แต่ไปๆ มาๆ กลับได้ดินแดน",
+      "start": 9.378,
+      "end": 11.185,
+      "startFrame": 281,
+      "endFrame": 336
+    },
+    {
+      "text": "หลุยเซียนาทั้งหมดมาครอง",
+      "start": 11.185,
+      "end": 13.075,
+      "startFrame": 336,
+      "endFrame": 392
+    },
+    {
+      "text": "ในราคาที่แทบไม่ต่างกัน!",
+      "start": 13.075,
+      "end": 14.943,
+      "startFrame": 392,
+      "endFrame": 448
+    },
+    {
+      "text": "แต่เรามาย้อนดูจุดเริ่มต้น",
+      "start": 15.123,
+      "end": 17.816,
+      "startFrame": 454,
+      "endFrame": 534
+    },
+    {
+      "text": "ค.ศ. 1802 • อังกฤษและฝรั่งเศสสงบศึก",
+      "start": 17.816,
+      "end": 20.94,
+      "startFrame": 534,
+      "endFrame": 628
+    },
+    {
+      "text": "หลังทำสงครามกันมาหลายปี",
+      "start": 20.94,
+      "end": 23.418,
+      "startFrame": 628,
+      "endFrame": 703
+    },
+    {
+      "text": "แต่ทั้งคู่รู้ดีว่าเป็นแค่พักรบสั้นๆ",
+      "start": 23.418,
+      "end": 27.188,
+      "startFrame": 703,
+      "endFrame": 816
+    },
+    {
+      "text": "ก่อนสงครามรอบใหม่จะเริ่มขึ้น!",
+      "start": 27.188,
+      "end": 30.264,
+      "startFrame": 816,
+      "endFrame": 908
+    },
+    {
+      "text": "นโปเลียนครองดินแดนกว้างใหญ่",
+      "start": 30.404,
+      "end": 33.189,
+      "startFrame": 912,
+      "endFrame": 996
+    },
+    {
+      "text": "ในอเมริกาเหนือ ที่ชื่อว่า หลุยเซียนา",
+      "start": 33.189,
+      "end": 36.695,
+      "startFrame": 996,
+      "endFrame": 1101
+    },
+    {
+      "text": "และมีแผนฟื้นฟูจักรวรรดิฝรั่งเศส",
+      "start": 36.695,
+      "end": 39.891,
+      "startFrame": 1101,
+      "endFrame": 1197
+    },
+    {
+      "text": "ขึ้นในทวีปอเมริกา!",
+      "start": 39.891,
+      "end": 41.704,
+      "startFrame": 1197,
+      "endFrame": 1251
+    },
+    {
+      "text": "และกุญแจสำคัญของแผนนี้",
+      "start": 41.844,
+      "end": 44.332,
+      "startFrame": 1255,
+      "endFrame": 1330
+    },
+    {
+      "text": "คือเกาะ แซ็ง-โดแม็ง (เฮติปัจจุบัน)",
+      "start": 44.332,
+      "end": 47.612,
+      "startFrame": 1330,
+      "endFrame": 1428
+    },
+    {
+      "text": "มันคือเครื่องปั๊มเงินชั้นดี!",
+      "start": 47.612,
+      "end": 50.666,
+      "startFrame": 1428,
+      "endFrame": 1520
+    },
+    {
+      "text": "จากไร่น้ำตาลและกาแฟขนาดมหึมา",
+      "start": 50.666,
+      "end": 53.832,
+      "startFrame": 1520,
+      "endFrame": 1615
+    },
+    {
+      "text": "ด้วยแรงงานหลายแสนคน... แบบฟรีๆ",
+      "start": 53.832,
+      "end": 56.833,
+      "startFrame": 1615,
+      "endFrame": 1705
+    },
+    {
+      "text": "ใช่ครับ... ระบบทาส",
+      "start": 56.993,
+      "end": 58.635,
+      "startFrame": 1710,
+      "endFrame": 1759
+    },
+    {
+      "text": "แต่พวกเขาทนไม่ไหว ลุกฮือปฏิวัติ!",
+      "start": 58.635,
+      "end": 62.153,
+      "startFrame": 1759,
+      "endFrame": 1865
+    },
+    {
+      "text": "จนฝรั่งเศสเสียการควบคุมเกาะนี้ไป",
+      "start": 62.153,
+      "end": 65.966,
+      "startFrame": 1865,
+      "endFrame": 1979
+    },
+    {
+      "text": "นโปเลียนจึงส่งกองทัพเรือไปยึดเกาะคืน",
+      "start": 66.106,
+      "end": 69.801,
+      "startFrame": 1983,
+      "endFrame": 2094
+    },
+    {
+      "text": "ช่วงแรกฝรั่งเศสเหมือนจะทำสำเร็จ",
+      "start": 69.801,
+      "end": 72.982,
+      "startFrame": 2094,
+      "endFrame": 2189
+    },
+    {
+      "text": "แต่แล้ว โรคไข้เหลือง ก็ระบาดหนัก!",
+      "start": 72.982,
+      "end": 76.061,
+      "startFrame": 2189,
+      "endFrame": 2282
+    },
+    {
+      "text": "จนฝรั่งเศสเสียเฮติไปตลอดกาล",
+      "start": 76.061,
+      "end": 78.832,
+      "startFrame": 2282,
+      "endFrame": 2365
+    },
+    {
+      "text": "ทำให้หลุยเซียนาไร้ประโยชน์ทันที",
+      "start": 78.832,
+      "end": 82.074,
+      "startFrame": 2365,
+      "endFrame": 2462
+    },
+    {
+      "text": "ในเวลาเดียวกัน พรมแดนสหรัฐฯ",
+      "start": 82.234,
+      "end": 84.808,
+      "startFrame": 2467,
+      "endFrame": 2544
+    },
+    {
+      "text": "ทอดยาวตามแม่น้ำมิสซิสซิปปี",
+      "start": 84.808,
+      "end": 87.382,
+      "startFrame": 2544,
+      "endFrame": 2621
+    },
+    {
+      "text": "เส้นทางขนสินค้าผ่านเมือง นิวออร์ลีนส์",
+      "start": 87.382,
+      "end": 90.947,
+      "startFrame": 2621,
+      "endFrame": 2728
+    },
+    {
+      "text": "ปี 1803 ประธานาธิบดี โทมัส เจฟเฟอร์สัน",
+      "start": 90.947,
+      "end": 94.313,
+      "startFrame": 2728,
+      "endFrame": 2829
+    },
+    {
+      "text": "จึงส่งทูตไปขอซื้อในราคา 10 ล้านดอลลาร์",
+      "start": 94.313,
+      "end": 97.938,
+      "startFrame": 2829,
+      "endFrame": 2938
+    },
+    {
+      "text": "สงครามกับอังกฤษกำลังจะเริ่ม นโปเลียนร้อนเงิน!",
+      "start": 98.078,
+      "end": 102.952,
+      "startFrame": 2942,
+      "endFrame": 3089
+    },
+    {
+      "text": "แถมหลุยเซียนาก็ไกลเกินจะปกป้องไหว",
+      "start": 102.952,
+      "end": 106.692,
+      "startFrame": 3089,
+      "endFrame": 3201
+    },
+    {
+      "text": "เขาจึงเสนอขายดินแดนทั้งหมด",
+      "start": 106.692,
+      "end": 109.639,
+      "startFrame": 3201,
+      "endFrame": 3289
+    },
+    {
+      "text": "ในราคาแค่ 15 ล้านดอลลาร์!",
+      "start": 109.639,
+      "end": 112.193,
+      "startFrame": 3289,
+      "endFrame": 3366
+    },
+    {
+      "text": "แม้ทูตทั้งสองไม่มีอำนาจทำดีลใหญ่ขนาดนั้น",
+      "start": 112.333,
+      "end": 115.796,
+      "startFrame": 3370,
+      "endFrame": 3474
+    },
+    {
+      "text": "แต่นี่คือโอกาสครั้งเดียวในชีวิต จึงตกลงทันที!",
+      "start": 115.796,
+      "end": 119.52,
+      "startFrame": 3474,
+      "endFrame": 3586
+    },
+    {
+      "text": "ขยายขนาดสหรัฐฯ เกือบ 2 เท่าในวันเดียว",
+      "start": 119.52,
+      "end": 122.464,
+      "startFrame": 3586,
+      "endFrame": 3674
+    },
+    {
+      "text": "ตกเอเคอร์ละแค่ 4 เซนต์เท่านั้น!",
+      "start": 122.464,
+      "end": 124.948,
+      "startFrame": 3674,
+      "endFrame": 3748
+    }
+  ]
+}

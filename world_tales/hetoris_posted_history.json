@@ -1,0 +1,76 @@
+{
+  "channel_name": "Hetoris",
+  "channel_id": "UCf4f77SL8mnp1Q5LGHzsjQw",
+  "posted_episodes": [
+    {
+      "episode_id": "ep03_tordesillas_line",
+      "video_id": "WHqZawUTnVM",
+      "title": "ขีดเส้นผ่าครึ่งโลก! ทำไมบราซิลพูดโปรตุเกสอยู่ประเทศเดียวในอเมริกาใต้?! 🌍🤯🇧🇷",
+      "privacy": "public",
+      "uploaded_at": "2026-11-26T20:12:40.838017"
+    },
+    {
+      "episode_id": "ep04_tulip_mania",
+      "video_id": "DjdbtfcYbZk",
+      "title": "ดอกไม้แค่ 1 หัว แพงกว่าคฤหาสน์หรูทั้งหลัง?! วิกฤตฟองสบู่ลูกแรกของโลก 🌷🤯🏠",
+      "privacy": "public",
+      "uploaded_at": "2026-11-26T20:13:03.834467"
+    },
+    {
+      "episode_id": "ep05_alaska_purchase",
+      "video_id": "IyLraUb0Nnc",
+      "title": "ซื้อแผ่นดินยักษ์ในราคาไร่ละไม่ถึง 2 บาท?! ทำไมรัสเซียยอมขายอะแลสกาให้อเมริกา 🇺🇸🤯🇷🇺",
+      "privacy": "public",
+      "uploaded_at": "2026-11-26T20:13:58.973526"
+    },
+    {
+      "episode_id": "ep06_covid19_lockdown",
+      "video_id": "3L8iuOs422I",
+      "title": "แค่ 90 วันหยุดโลกทั้งใบ! ทำไมไวรัสโควิด-19 ถึงล็อกดาวน์คน 4,000 ล้านคนพร้อมกัน?! 🌍😷✈️",
+      "privacy": "public",
+      "uploaded_at": "2026-11-26T20:14:53.566379"
+    },
+    {
+      "episode_id": "ep01_ww1_wrong_turn",
+      "video_id": "BkWwoFlztUE",
+      "title": "เลี้ยวผิดซอยครั้งเดียว... ลากทั้งโลกเข้าสู่สงครามโลกครั้งที่ 1 ได้ยังไง?! 🌍💥",
+      "privacy": "public",
+      "uploaded_at": "2026-11-26T21:01:11.184544"
+    },
+    {
+      "episode_id": "ep02_louisiana_purchase",
+      "video_id": "pKWbgs2ZWNk",
+      "title": "ตั้งใจซื้อแค่ 1 เมือง... แต่ได้ครึ่งทวีป! ดีล 15 ล้านดอลลาร์ของนโปเลียน 🇺🇸🤯🇫🇷",
+      "privacy": "public",
+      "uploaded_at": "2026-11-26T21:01:57.952684"
+    },
+    {
+      "episode_id": "ep08_panama_canal",
+      "video_id": "nRURKwdS6rk",
+      "title": "หนุนสร้างประเทศใหม่ เพื่อขุดคลองเดียว?! ความลับของ 'คลองปานามา' ลิฟต์น้ำยกเรือข้ามภูเขา 🚢🤯🌎",
+      "privacy": "public",
+      "uploaded_at": "2026-11-27T08:40:09.373031"
+    },
+    {
+      "episode_id": "ep09_korea_38th_parallel",
+      "video_id": "_8Zm9DKo1K0",
+      "title": "มีเวลาคิดแค่ 30 นาที?! ทำไม 'เกาหลีเหนือ–เกาหลีใต้' ถึงถูกขีดเส้นผ่าครึ่งประเทศ! 🇰🇷🤯🇰🇵",
+      "privacy": "public",
+      "uploaded_at": "2026-11-27T21:18:13.706814"
+    },
+    {
+      "episode_id": "ep10_berlin_wall",
+      "video_id": "a9sMHlhRnZc",
+      "title": "โฆษกพูดผิดประโยคเดียว... ทำลาย 'กำแพงเบอร์ลิน' ในคืนเดียว?! ความลับเกาะเบอร์ลินตะวันตก 🧱🤯🇩🇪",
+      "privacy": "scheduled:2026-11-28T11:30:00Z",
+      "uploaded_at": "2026-11-27T21:18:37.147185"
+    },
+    {
+      "episode_id": "ep11_cuban_missile_crisis",
+      "video_id": "xumxRyBIs0U",
+      "title": "เหลือแค่ 1 โหวต... โลกแตก! ชายคนเดียวที่สั่ง 'ห้ามยิงนิวเคลียร์!' ☢️🤯🌎",
+      "privacy": "scheduled:2026-11-29T11:30:00Z",
+      "uploaded_at": "2026-11-27T21:19:21.911207"
+    }
+  ]
+}

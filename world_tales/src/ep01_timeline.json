@@ -1,0 +1,643 @@
+{
+  "episodeId": "ep01_ww1_wrong_turn",
+  "title": "คนขับรถเลี้ยวผิดซอยแค่ครั้งเดียว... ลากทั้งโลกเข้าสู่สงครามโลกครั้งที่ 1 ได้ยังไง?",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalSeconds": 81.733,
+  "totalFrames": 2452,
+  "scenes": [
+    {
+      "id": "beat_01",
+      "scene": "hook_wrong_turn",
+      "start": 0.14,
+      "voEnd": 12.385,
+      "end": 12.605,
+      "startFrame": 0,
+      "endFrame": 378,
+      "durationInFrames": 378,
+      "subs": [
+        {
+          "text": "เชื่อไหมครับว่า",
+          "start": 0.14,
+          "end": 1.389,
+          "startFrame": 4,
+          "endFrame": 42
+        },
+        {
+          "text": "มหาสงครามที่คร่าชีวิตผู้คน",
+          "start": 1.389,
+          "end": 3.555,
+          "startFrame": 42,
+          "endFrame": 107
+        },
+        {
+          "text": "กว่า 20 ล้านคน",
+          "start": 3.555,
+          "end": 4.555,
+          "startFrame": 107,
+          "endFrame": 137
+        },
+        {
+          "text": "และล้มล้าง 4 จักรวรรดิยักษ์ใหญ่",
+          "start": 4.555,
+          "end": 6.971,
+          "startFrame": 137,
+          "endFrame": 209
+        },
+        {
+          "text": "เริ่มต้นจากการที่",
+          "start": 6.971,
+          "end": 8.387,
+          "startFrame": 209,
+          "endFrame": 252
+        },
+        {
+          "text": "คนขับรถเลี้ยวผิดซอย!",
+          "start": 8.387,
+          "end": 9.969,
+          "startFrame": 252,
+          "endFrame": 299
+        },
+        {
+          "text": "แค่ครั้งเดียว... หน้าร้านแซนด์วิช!",
+          "start": 9.969,
+          "end": 12.435,
+          "startFrame": 299,
+          "endFrame": 373
+        }
+      ]
+    },
+    {
+      "id": "beat_02",
+      "scene": "rewind_1914_alliances",
+      "start": 12.605,
+      "voEnd": 20.83,
+      "end": 21.03,
+      "startFrame": 378,
+      "endFrame": 631,
+      "durationInFrames": 253,
+      "subs": [
+        {
+          "text": "แต่เรื่องทั้งหมด",
+          "start": 12.605,
+          "end": 13.824,
+          "startFrame": 378,
+          "endFrame": 415
+        },
+        {
+          "text": "ต้องย้อนกลับไปในปี 1914",
+          "start": 13.824,
+          "end": 15.499,
+          "startFrame": 415,
+          "endFrame": 465
+        },
+        {
+          "text": "วันที่ทวีปยุโรปเต็มไปด้วย",
+          "start": 15.499,
+          "end": 17.403,
+          "startFrame": 465,
+          "endFrame": 522
+        },
+        {
+          "text": "สนธิสัญญาพันธมิตรลับ",
+          "start": 17.403,
+          "end": 18.926,
+          "startFrame": 522,
+          "endFrame": 568
+        },
+        {
+          "text": "ที่ผูกไว้เหมือนระเบิดเวลา!",
+          "start": 18.926,
+          "end": 20.88,
+          "startFrame": 568,
+          "endFrame": 626
+        }
+      ]
+    },
+    {
+      "id": "beat_03",
+      "scene": "sarajevo_bomb_fail",
+      "start": 21.03,
+      "voEnd": 31.236,
+      "end": 31.416,
+      "startFrame": 631,
+      "endFrame": 942,
+      "durationInFrames": 311,
+      "subs": [
+        {
+          "text": "28 มิถุนายน 1914",
+          "start": 21.03,
+          "end": 22.459,
+          "startFrame": 631,
+          "endFrame": 674
+        },
+        {
+          "text": "รัชทายาทออสเตรีย-ฮังการี",
+          "start": 22.459,
+          "end": 24.806,
+          "startFrame": 674,
+          "endFrame": 744
+        },
+        {
+          "text": "เสด็จเยือนเมืองซาราเยโว",
+          "start": 24.806,
+          "end": 27.154,
+          "startFrame": 744,
+          "endFrame": 815
+        },
+        {
+          "text": "มือสังหารปาระเบิดใส่ขบวนรถ",
+          "start": 27.154,
+          "end": 29.807,
+          "startFrame": 815,
+          "endFrame": 894
+        },
+        {
+          "text": "แต่ดันพลาดเป้า!",
+          "start": 29.807,
+          "end": 31.286,
+          "startFrame": 894,
+          "endFrame": 939
+        }
+      ]
+    },
+    {
+      "id": "beat_04",
+      "scene": "cutaway_sandwich_shop",
+      "start": 31.416,
+      "voEnd": 42.687,
+      "end": 42.967,
+      "startFrame": 942,
+      "endFrame": 1289,
+      "durationInFrames": 347,
+      "subs": [
+        {
+          "text": "ขบวนรถรีบเปลี่ยนเส้นทางหนี",
+          "start": 31.416,
+          "end": 33.636,
+          "startFrame": 942,
+          "endFrame": 1009
+        },
+        {
+          "text": "แต่ดันลืมบอกคนขับรถ!",
+          "start": 33.636,
+          "end": 35.258,
+          "startFrame": 1009,
+          "endFrame": 1058
+        },
+        {
+          "text": "เขาเลี้ยวผิดซอย",
+          "start": 35.258,
+          "end": 36.539,
+          "startFrame": 1058,
+          "endFrame": 1096
+        },
+        {
+          "text": "แล้วเหยียบเบรกจอดนิ่ง",
+          "start": 36.539,
+          "end": 38.332,
+          "startFrame": 1096,
+          "endFrame": 1150
+        },
+        {
+          "text": "ตรงหน้า กัฟรีโล พรินซิป",
+          "start": 38.332,
+          "end": 40.125,
+          "startFrame": 1150,
+          "endFrame": 1204
+        },
+        {
+          "text": "ที่เพิ่งเดินออกจากร้านพอดีเป๊ะ!",
+          "start": 40.125,
+          "end": 42.737,
+          "startFrame": 1204,
+          "endFrame": 1282
+        }
+      ]
+    },
+    {
+      "id": "beat_05",
+      "scene": "domino_chains",
+      "start": 42.967,
+      "voEnd": 55.145,
+      "end": 55.345,
+      "startFrame": 1289,
+      "endFrame": 1660,
+      "durationInFrames": 371,
+      "subs": [
+        {
+          "text": "กระสุนนัดนั้นจุดชนวนโดมิโน!",
+          "start": 42.967,
+          "end": 45.384,
+          "startFrame": 1289,
+          "endFrame": 1362
+        },
+        {
+          "text": "ออสเตรีย-ฮังการี บุกเซอร์เบีย",
+          "start": 45.384,
+          "end": 47.894,
+          "startFrame": 1362,
+          "endFrame": 1437
+        },
+        {
+          "text": "รัสเซียโดดเข้ามาปกป้องทันที",
+          "start": 47.894,
+          "end": 50.404,
+          "startFrame": 1437,
+          "endFrame": 1512
+        },
+        {
+          "text": "เยอรมนีจึงโดดเข้ามาช่วยออสเตรีย",
+          "start": 50.404,
+          "end": 53.286,
+          "startFrame": 1512,
+          "endFrame": 1599
+        },
+        {
+          "text": "ตามสนธิสัญญาพันธมิตร!",
+          "start": 53.286,
+          "end": 55.195,
+          "startFrame": 1599,
+          "endFrame": 1656
+        }
+      ]
+    },
+    {
+      "id": "beat_06",
+      "scene": "belgium_treaty_world",
+      "start": 55.345,
+      "voEnd": 68.677,
+      "end": 68.897,
+      "startFrame": 1660,
+      "endFrame": 2067,
+      "durationInFrames": 407,
+      "subs": [
+        {
+          "text": "เยอรมนีไม่อยากรับศึกสองด้าน",
+          "start": 55.345,
+          "end": 57.845,
+          "startFrame": 1660,
+          "endFrame": 1735
+        },
+        {
+          "text": "จึงบุกอ้อมเข้าฝรั่งเศส",
+          "start": 57.845,
+          "end": 59.882,
+          "startFrame": 1735,
+          "endFrame": 1796
+        },
+        {
+          "text": "โดยเดินทัพผ่าเบลเยียมที่เป็นกลาง",
+          "start": 59.882,
+          "end": 62.844,
+          "startFrame": 1796,
+          "endFrame": 1885
+        },
+        {
+          "text": "ละเมิดสนธิสัญญาลอนดอน ปี 1839",
+          "start": 62.844,
+          "end": 65.344,
+          "startFrame": 1885,
+          "endFrame": 1960
+        },
+        {
+          "text": "ดึงจักรวรรดิอังกฤษเข้าสู่สงครามทันที!",
+          "start": 65.344,
+          "end": 68.727,
+          "startFrame": 1960,
+          "endFrame": 2062
+        }
+      ]
+    },
+    {
+      "id": "beat_07",
+      "scene": "versailles_payoff",
+      "start": 68.897,
+      "voEnd": 81.292,
+      "end": 81.742,
+      "startFrame": 2067,
+      "endFrame": 2452,
+      "durationInFrames": 385,
+      "subs": [
+        {
+          "text": "4 ปีต่อมา สงครามจบลง",
+          "start": 68.897,
+          "end": 70.479,
+          "startFrame": 2067,
+          "endFrame": 2114
+        },
+        {
+          "text": "ด้วยผู้เสียชีวิตกว่า 20 ล้านคน",
+          "start": 70.479,
+          "end": 72.941,
+          "startFrame": 2114,
+          "endFrame": 2188
+        },
+        {
+          "text": "ปิดฉากด้วย สนธิสัญญาแวร์ซาย",
+          "start": 72.941,
+          "end": 75.226,
+          "startFrame": 2188,
+          "endFrame": 2257
+        },
+        {
+          "text": "ที่บีบเยอรมนีจนหลังแอ่น",
+          "start": 75.226,
+          "end": 77.248,
+          "startFrame": 2257,
+          "endFrame": 2317
+        },
+        {
+          "text": "กลายเป็นชนวนระเบิดลูกใหม่",
+          "start": 77.248,
+          "end": 79.446,
+          "startFrame": 2317,
+          "endFrame": 2383
+        },
+        {
+          "text": "ของสงครามโลกครั้งที่ 2!",
+          "start": 79.446,
+          "end": 81.342,
+          "startFrame": 2383,
+          "endFrame": 2440
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "text": "เชื่อไหมครับว่า",
+      "start": 0.14,
+      "end": 1.389,
+      "startFrame": 4,
+      "endFrame": 42
+    },
+    {
+      "text": "มหาสงครามที่คร่าชีวิตผู้คน",
+      "start": 1.389,
+      "end": 3.555,
+      "startFrame": 42,
+      "endFrame": 107
+    },
+    {
+      "text": "กว่า 20 ล้านคน",
+      "start": 3.555,
+      "end": 4.555,
+      "startFrame": 107,
+      "endFrame": 137
+    },
+    {
+      "text": "และล้มล้าง 4 จักรวรรดิยักษ์ใหญ่",
+      "start": 4.555,
+      "end": 6.971,
+      "startFrame": 137,
+      "endFrame": 209
+    },
+    {
+      "text": "เริ่มต้นจากการที่",
+      "start": 6.971,
+      "end": 8.387,
+      "startFrame": 209,
+      "endFrame": 252
+    },
+    {
+      "text": "คนขับรถเลี้ยวผิดซอย!",
+      "start": 8.387,
+      "end": 9.969,
+      "startFrame": 252,
+      "endFrame": 299
+    },
+    {
+      "text": "แค่ครั้งเดียว... หน้าร้านแซนด์วิช!",
+      "start": 9.969,
+      "end": 12.435,
+      "startFrame": 299,
+      "endFrame": 373
+    },
+    {
+      "text": "แต่เรื่องทั้งหมด",
+      "start": 12.605,
+      "end": 13.824,
+      "startFrame": 378,
+      "endFrame": 415
+    },
+    {
+      "text": "ต้องย้อนกลับไปในปี 1914",
+      "start": 13.824,
+      "end": 15.499,
+      "startFrame": 415,
+      "endFrame": 465
+    },
+    {
+      "text": "วันที่ทวีปยุโรปเต็มไปด้วย",
+      "start": 15.499,
+      "end": 17.403,
+      "startFrame": 465,
+      "endFrame": 522
+    },
+    {
+      "text": "สนธิสัญญาพันธมิตรลับ",
+      "start": 17.403,
+      "end": 18.926,
+      "startFrame": 522,
+      "endFrame": 568
+    },
+    {
+      "text": "ที่ผูกไว้เหมือนระเบิดเวลา!",
+      "start": 18.926,
+      "end": 20.88,
+      "startFrame": 568,
+      "endFrame": 626
+    },
+    {
+      "text": "28 มิถุนายน 1914",
+      "start": 21.03,
+      "end": 22.459,
+      "startFrame": 631,
+      "endFrame": 674
+    },
+    {
+      "text": "รัชทายาทออสเตรีย-ฮังการี",
+      "start": 22.459,
+      "end": 24.806,
+      "startFrame": 674,
+      "endFrame": 744
+    },
+    {
+      "text": "เสด็จเยือนเมืองซาราเยโว",
+      "start": 24.806,
+      "end": 27.154,
+      "startFrame": 744,
+      "endFrame": 815
+    },
+    {
+      "text": "มือสังหารปาระเบิดใส่ขบวนรถ",
+      "start": 27.154,
+      "end": 29.807,
+      "startFrame": 815,
+      "endFrame": 894
+    },
+    {
+      "text": "แต่ดันพลาดเป้า!",
+      "start": 29.807,
+      "end": 31.286,
+      "startFrame": 894,
+      "endFrame": 939
+    },
+    {
+      "text": "ขบวนรถรีบเปลี่ยนเส้นทางหนี",
+      "start": 31.416,
+      "end": 33.636,
+      "startFrame": 942,
+      "endFrame": 1009
+    },
+    {
+      "text": "แต่ดันลืมบอกคนขับรถ!",
+      "start": 33.636,
+      "end": 35.258,
+      "startFrame": 1009,
+      "endFrame": 1058
+    },
+    {
+      "text": "เขาเลี้ยวผิดซอย",
+      "start": 35.258,
+      "end": 36.539,
+      "startFrame": 1058,
+      "endFrame": 1096
+    },
+    {
+      "text": "แล้วเหยียบเบรกจอดนิ่ง",
+      "start": 36.539,
+      "end": 38.332,
+      "startFrame": 1096,
+      "endFrame": 1150
+    },
+    {
+      "text": "ตรงหน้า กัฟรีโล พรินซิป",
+      "start": 38.332,
+      "end": 40.125,
+      "startFrame": 1150,
+      "endFrame": 1204
+    },
+    {
+      "text": "ที่เพิ่งเดินออกจากร้านพอดีเป๊ะ!",
+      "start": 40.125,
+      "end": 42.737,
+      "startFrame": 1204,
+      "endFrame": 1282
+    },
+    {
+      "text": "กระสุนนัดนั้นจุดชนวนโดมิโน!",
+      "start": 42.967,
+      "end": 45.384,
+      "startFrame": 1289,
+      "endFrame": 1362
+    },
+    {
+      "text": "ออสเตรีย-ฮังการี บุกเซอร์เบีย",
+      "start": 45.384,
+      "end": 47.894,
+      "startFrame": 1362,
+      "endFrame": 1437
+    },
+    {
+      "text": "รัสเซียโดดเข้ามาปกป้องทันที",
+      "start": 47.894,
+      "end": 50.404,
+      "startFrame": 1437,
+      "endFrame": 1512
+    },
+    {
+      "text": "เยอรมนีจึงโดดเข้ามาช่วยออสเตรีย",
+      "start": 50.404,
+      "end": 53.286,
+      "startFrame": 1512,
+      "endFrame": 1599
+    },
+    {
+      "text": "ตามสนธิสัญญาพันธมิตร!",
+      "start": 53.286,
+      "end": 55.195,
+      "startFrame": 1599,
+      "endFrame": 1656
+    },
+    {
+      "text": "เยอรมนีไม่อยากรับศึกสองด้าน",
+      "start": 55.345,
+      "end": 57.845,
+      "startFrame": 1660,
+      "endFrame": 1735
+    },
+    {
+      "text": "จึงบุกอ้อมเข้าฝรั่งเศส",
+      "start": 57.845,
+      "end": 59.882,
+      "startFrame": 1735,
+      "endFrame": 1796
+    },
+    {
+      "text": "โดยเดินทัพผ่าเบลเยียมที่เป็นกลาง",
+      "start": 59.882,
+      "end": 62.844,
+      "startFrame": 1796,
+      "endFrame": 1885
+    },
+    {
+      "text": "ละเมิดสนธิสัญญาลอนดอน ปี 1839",
+      "start": 62.844,
+      "end": 65.344,
+      "startFrame": 1885,
+      "endFrame": 1960
+    },
+    {
+      "text": "ดึงจักรวรรดิอังกฤษเข้าสู่สงครามทันที!",
+      "start": 65.344,
+      "end": 68.727,
+      "startFrame": 1960,
+      "endFrame": 2062
+    },
+    {
+      "text": "4 ปีต่อมา สงครามจบลง",
+      "start": 68.897,
+      "end": 70.479,
+      "startFrame": 2067,
+      "endFrame": 2114
+    },
+    {
+      "text": "ด้วยผู้เสียชีวิตกว่า 20 ล้านคน",
+      "start": 70.479,
+      "end": 72.941,
+      "startFrame": 2114,
+      "endFrame": 2188
+    },
+    {
+      "text": "ปิดฉากด้วย สนธิสัญญาแวร์ซาย",
+      "start": 72.941,
+      "end": 75.226,
+      "startFrame": 2188,
+      "endFrame": 2257
+    },
+    {
+      "text": "ที่บีบเยอรมนีจนหลังแอ่น",
+      "start": 75.226,
+      "end": 77.248,
+      "startFrame": 2257,
+      "endFrame": 2317
+    },
+    {
+      "text": "กลายเป็นชนวนระเบิดลูกใหม่",
+      "start": 77.248,
+      "end": 79.446,
+      "startFrame": 2317,
+      "endFrame": 2383
+    },
+    {
+      "text": "ของสงครามโลกครั้งที่ 2!",
+      "start": 79.446,
+      "end": 81.342,
+      "startFrame": 2383,
+      "endFrame": 2440
+    }
+  ]
+}
