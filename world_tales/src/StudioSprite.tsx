@@ -137,7 +137,15 @@ export type SpriteName =
   | "jp_tsunami_wave"
   | "jp_tsunami_stone"
   | "jp_nuclear_plant"
-  | "jp_warning_buoy";
+  | "jp_warning_buoy"
+  | "ch_control_engineer"
+  | "ch_liquidator_hazmat"
+  | "ch_suicide_diver"
+  | "ch_swedish_scientist"
+  | "ch_reactor_ruin"
+  | "ch_pripyat_ferris"
+  | "ch_radiation_cloud"
+  | "ch_sarcophagus_arch";
 
 interface StudioSpriteProps {
   name: SpriteName;

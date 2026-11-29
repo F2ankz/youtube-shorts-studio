@@ -13,6 +13,7 @@ import { Ep10BerlinWallShort, Ep10Thumbnail } from "./Ep10BerlinWallShort";
 import { Ep11CubanMissileShort, Ep11Thumbnail } from "./Ep11CubanMissileShort";
 import { Ep12SiamSurvivalShort, Ep12Thumbnail } from "./Ep12SiamSurvivalShort";
 import { Ep13JapanTsunamiShort, Ep13Thumbnail } from "./Ep13JapanTsunamiShort";
+import { Ep14ChernobylShort, Ep14Thumbnail } from "./Ep14ChernobylShort";
 import timelineEp01 from "./ep01_timeline.json";
 import timelineEp02 from "./ep02_timeline.json";
 import timelineEp03 from "./ep03_timeline.json";
@@ -26,10 +27,20 @@ import timelineEp10 from "./ep10_timeline.json";
 import timelineEp11 from "./ep11_timeline.json";
 import timelineEp12 from "./ep12_timeline.json";
 import timelineEp13 from "./ep13_timeline.json";
+import timelineEp14 from "./ep14_timeline.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="Ep14ChernobylShort"
+        component={Ep14ChernobylShort}
+        durationInFrames={timelineEp14.totalFrames}
+        fps={timelineEp14.fps}
+        width={1080}
+        height={1920}
+      />
+      <Still id="Ep14Thumbnail" component={Ep14Thumbnail} width={1080} height={1920} />
       <Composition
         id="Ep13JapanTsunamiShort"
         component={Ep13JapanTsunamiShort}

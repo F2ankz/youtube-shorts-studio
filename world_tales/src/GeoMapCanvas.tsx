@@ -51,6 +51,12 @@ export const COUNTRY_IDS = {
   BOSNIA: ["070"],
   SERBIA: ["688"],
   GERMANY: ["276"],
+  POLAND: ["616"],
+  SWEDEN: ["752"],
+  FINLAND: ["246"],
+  NORWAY: ["578"],
+  UKRAINE: ["804"],
+  BELARUS: ["112"],
   RUSSIA_1914: ["643", "804", "112"],
   USSR: ["643", "804", "112", "398", "860", "795", "417", "762", "051", "031", "268", "233", "428", "440", "498"],
   FRANCE: ["250"],
@@ -359,6 +365,10 @@ export const GeoMapCanvas: React.FC<GeoMapCanvasProps> = ({
     () => ((mapBounds as any).japan ? projectBounds((mapBounds as any).japan) : null),
     [projection]
   );
+  const chernobylRect = useMemo(
+    () => ((mapBounds as any).chernobyl ? projectBounds((mapBounds as any).chernobyl) : null),
+    [projection]
+  );
   const alaskaRect = useMemo(() => {
     const b = (mapBounds as any).alaska;
     if (!b) return null;
@@ -561,6 +571,25 @@ export const GeoMapCanvas: React.FC<GeoMapCanvasProps> = ({
               top: hollandRect.top,
               width: hollandRect.width,
               height: hollandRect.height,
+              maxWidth: "none",
+              pointerEvents: "none",
+              WebkitMaskImage: FEATHER_MASK,
+              WebkitMaskComposite: "source-in",
+              maskComposite: "intersect",
+            }}
+          />
+        )}
+
+        {/* 2d-2. Ultra-High-Res z=7 Chernobyl / Ukraine / Southern Belarus Close-Up Overlay */}
+        {chernobylRect && scale > 1550 && centerLon > 22 && centerLon < 40 && centerLat > 46 && centerLat < 56 && (
+          <Img
+            src={staticFile(isVintage ? "maps/chernobyl_vintage_hires.jpg" : "maps/chernobyl_satellite_hires.jpg")}
+            style={{
+              position: "absolute",
+              left: chernobylRect.left,
+              top: chernobylRect.top,
+              width: chernobylRect.width,
+              height: chernobylRect.height,
               maxWidth: "none",
               pointerEvents: "none",
               WebkitMaskImage: FEATHER_MASK,

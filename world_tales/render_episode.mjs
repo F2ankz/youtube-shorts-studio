@@ -23,6 +23,7 @@ const EPISODES = {
   ep11: { comp: "Ep11CubanMissileShort", thumb: "Ep11Thumbnail", slug: "ep11_cuban_missile_crisis", wav: "ep11_cuban_missile_crisis_master.wav" },
   ep12: { comp: "Ep12SiamSurvivalShort", thumb: "Ep12Thumbnail", slug: "ep12_siam_colonial_survival", wav: "ep12_siam_colonial_survival_master.wav" },
   ep13: { comp: "Ep13JapanTsunamiShort", thumb: "Ep13Thumbnail", slug: "ep13_japan_tsunami_2011", wav: "ep13_japan_tsunami_2011_master.wav" },
+  ep14: { comp: "Ep14ChernobylShort", thumb: "Ep14Thumbnail", slug: "ep14_chernobyl_1986", wav: "ep14_chernobyl_1986_master.wav" },
 };
 
 function findFfmpeg() {
