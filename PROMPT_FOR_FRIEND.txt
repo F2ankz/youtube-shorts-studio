@@ -1,0 +1,14 @@
+ให้ทำตามขั้นตอนนี้เป็นอันดับแรกเลย:
+
+1. โคลนโปรเจกต์สตูดิโอสร้างคลิปและชุด Skill ทั้งหมดลงเครื่องด้วยคำสั่ง:
+   git clone https://github.com/F2ankz/youtube-shorts-studio.git
+   แล้วเข้าไปในโฟลเดอร์ youtube-shorts-studio
+
+2. รันสคริปต์ติดตั้งทุกอย่างอัตโนมัติทันที:
+   - ถ้าเป็น Windows (PowerShell): รัน .\setup-studio.ps1
+   - ถ้าเป็น Mac/Linux: รัน chmod +x setup-studio.sh && ./setup-studio.sh
+   (เพื่อติดตั้ง Global Skills ทั้งหมดเข้า AI, ลงแพ็กเกจ Node/Remotion + Python + FFmpeg และแตกไฟล์เสียงมาสเตอร์ของ EP.01 ถึง EP.13 ให้พร้อมใช้งาน)
+
+3. เปิดอ่านกฎเหล็กในไฟล์ AGENTS.md และอ่านสกิลแม่บทใน .agents/skills/youtube-shorts-master/SKILL.md รวมถึงสกิลย่อยทั้งหมดใน .agents/skills/ (thai-world-explainer, thai-clear-tts, high-ctr-shorts-cover, thai-harfbuzz-typography, human-shorts-commentator, flow-mcp) ให้เข้าใจครบทั้งระบบ ภาพ แผนที่ 1:10m เสียงพากย์โทนธรรมชาติ EP.06 ปกโปสเตอร์ และฟอนต์ภาษาไทย HarfBuzz
+
+4. พอติดตั้งเสร็จแล้ว ให้เช็กความพร้อมด้วยการเปิดพรีวิวโปรเจกต์ (cd world_tales แล้วเช็กว่าพร้อมรัน npx remotion studio หรือ node render_episode.mjs) แล้วแจ้งฉันว่าพร้อมให้สั่ง "แก้ไขคลิปเดิม (EP.01-EP.13)" หรือ "สร้างคลิปตอนใหม่" ได้เลย (ถ้าต้องสร้างเสียงพากย์ใหม่ ค่อยถาม GEMINI_API_KEY จากฉันไปใส่ใน world_tales/.env)
