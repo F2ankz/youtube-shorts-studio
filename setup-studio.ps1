@@ -24,7 +24,8 @@ Copy-Item -Recurse -Force (Join-Path $RepoRoot ".agents\skills\*") $AgySkillsDir
 $ClaudeSkillsDir = Join-Path $env:USERPROFILE ".claude\skills"
 New-Item -ItemType Directory -Force -Path $ClaudeSkillsDir | Out-Null
 Copy-Item -Recurse -Force (Join-Path $RepoRoot ".agents\skills\*") $ClaudeSkillsDir
-Write-Host "  -> Installed 9 studio skills to $AgyPluginDir and $ClaudeSkillsDir" -ForegroundColor Green
+$SkillCount = (Get-ChildItem -Directory (Join-Path $RepoRoot ".agents\skills")).Count
+Write-Host "  -> Installed $SkillCount studio skills to $AgyPluginDir and $ClaudeSkillsDir" -ForegroundColor Green
 
 Write-Host "=== [2/4] Installing Remotion & Node Dependencies (world_tales) ===" -ForegroundColor Cyan
 Push-Location (Join-Path $RepoRoot "world_tales")

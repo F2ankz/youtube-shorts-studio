@@ -7,7 +7,7 @@
    - บน Windows (PowerShell): รัน `.\setup-studio.ps1`
    - บน macOS / Linux: รัน `chmod +x setup-studio.sh && ./setup-studio.sh`
 2. **ติดตั้ง Flow MCP (ถ้าผู้ใช้ต้องการเจนวิดีโอ Veo / ภาพจาก Google Flow):** รัน `powershell -ExecutionPolicy Bypass -File .\flow-mcp\flow-mcp\install.ps1` (Windows) หรือ `bash ./flow-mcp/flow-mcp/install.sh` (macOS/Linux)
-3. **เปิดอ่านสกิลแม่บทก่อนเริ่มสร้างหรือแก้ไขคลิปทุกครั้ง:** อ่าน [`.agents/skills/youtube-shorts-master/SKILL.md`](.agents/skills/youtube-shorts-master/SKILL.md) ร่วมกับสกิลเฉพาะด้านใน `.agents/skills/` (`thai-world-explainer`, `thai-clear-tts`, `high-ctr-shorts-cover`, `thai-harfbuzz-typography`, `human-shorts-commentator`, `flow-mcp`)
+3. **เปิดอ่านสกิลแม่บทก่อนเริ่มสร้างหรือแก้ไขคลิปทุกครั้ง:** อ่าน [`.agents/skills/youtube-shorts-master/SKILL.md`](.agents/skills/youtube-shorts-master/SKILL.md) ร่วมกับสกิลเฉพาะด้านใน `.agents/skills/` (`thai-world-explainer`, `thai-cosmos-explainer`, `cosmos-expert-council`, `astropy`, `thai-clear-tts`, `high-ctr-shorts-cover`, `thai-harfbuzz-typography`, `human-shorts-commentator`, `flow-mcp`)
 4. **ตั้งค่า API Key (เฉพาะกรณีต้องการสังเคราะห์เสียงพากย์ใหม่ด้วย Gemini TTS):** หากยังไม่มีไฟล์ `world_tales/.env` ให้คัดลอกจาก `world_tales/.env.example` แล้วถาม `GEMINI_API_KEY` จากผู้ใช้มาใส่ (หากแค่แก้ภาพ/ซับไตเติล/ปกของ EP.01–EP.13 สามารถใช้ไฟล์เสียงที่แตกออกมาเรนเดอร์ด้วย `node render_episode.mjs ep13` ได้ทันทีโดยไม่ต้องใช้คีย์!)
 
 ## กฎบังคับด้านฟอนต์และการเรนเดอร์ภาษาไทย (Thai Typography & Zero-Typo Rule — MANDATORY)

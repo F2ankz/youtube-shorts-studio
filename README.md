@@ -19,6 +19,9 @@
 | **[`thai-harfbuzz-typography`](./.agents/skills/thai-harfbuzz-typography/SKILL.md)** | กฎเหล็กฟอนต์ `IBM Plex Sans Thai` ผ่าน Chromium HarfBuzz (ห้ามใช้ Pillow วาดภาษาไทยเด็ดขาด), `paint-order: stroke fill`, กฎห้ามคำติ่งบรรทัด 3 และ Visual QA Gate |
 | **[`human-shorts-commentator`](./.agents/skills/human-shorts-commentator/SKILL.md)** | สูตรพากย์คลิปไวรัล/กีฬาแบบต่อเนื่องไร้รอยต่อ (`Single-Take Voice` + `gemini-3.5-transcribe` ซับระดับคำ) |
 | **[`flow-mcp`](./.agents/skills/flow-mcp/SKILL.md)** | สกิลและเซิร์ฟเวอร์เชื่อมต่อ Google Flow (Veo / Imagen) สำหรับเจนภาพและวิดีโอหลายฉากต่อเนื่อง (`flow-mcp/`) |
+| **[`thai-cosmos-explainer`](./.agents/skills/thai-cosmos-explainer/SKILL.md)** | สกิลผลิตช่องจักรวาลครบทุกสเกล (ระบบสุริยะ → ดาวเคราะห์นอกระบบ → หลุมดำ → กาแล็กซี → เส้นใยจักรวาล → มัลติเวิร์ส 4 ระดับ) พร้อมคลังความรู้ 9 โมดูลอัปเดตปี 2026 + สคริปต์ดึงภาพและข้อมูล NASA API (`nasa_media_fetcher.py`) |
+| **[`cosmos-expert-council`](./.agents/skills/cosmos-expert-council/SKILL.md)** | สภาผู้เชี่ยวชาญดาราศาสตร์และฟิสิกส์ทฤษฎี 8 สาขา (MIT จาก K-Dense Scientific Agents) สำหรับ Fact-Check และแยกแยะข้อเท็จจริงออกจากสมมติฐานมัลติเวิร์ส (Tier 1–4) |
+| **[`astropy`](./.agents/skills/astropy/SKILL.md)** | สกิลคำนวณดาราศาสตร์และจักรวาลวิทยาแม่นยำด้วย Python `Astropy` (`Planck18`, Redshift/Comoving Distance, พิกัดท้องฟ้า, FITS) |
 | **[`video-editing`](./.agents/skills/video-editing/SKILL.md)** & **[`media-use`](./.agents/skills/media-use/SKILL.md)** | ไปป์ไลน์ตัดต่อฟุตเทจจริงด้วย FFmpeg + Remotion และจัดการสื่อประกอบ |
 
 *(รวมถึงชุดสกิลเสริมด้าน Remotion และเสียงใน `world_tales/.agents/skills/` และ SOP งาน B2B ของพรีเมียมใน `forupremium/MASTER_PLAYBOOK.md`)*

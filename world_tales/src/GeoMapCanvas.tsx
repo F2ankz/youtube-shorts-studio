@@ -57,6 +57,9 @@ export const COUNTRY_IDS = {
   NORWAY: ["578"],
   UKRAINE: ["804"],
   BELARUS: ["112"],
+  KAZAKHSTAN: ["398"],
+  UZBEKISTAN: ["860"],
+  TURKMENISTAN: ["795"],
   RUSSIA_1914: ["643", "804", "112"],
   USSR: ["643", "804", "112", "398", "860", "795", "417", "762", "051", "031", "268", "233", "428", "440", "498"],
   FRANCE: ["250"],
@@ -369,6 +372,10 @@ export const GeoMapCanvas: React.FC<GeoMapCanvasProps> = ({
     () => ((mapBounds as any).chernobyl ? projectBounds((mapBounds as any).chernobyl) : null),
     [projection]
   );
+  const aralRect = useMemo(
+    () => ((mapBounds as any).aral ? projectBounds((mapBounds as any).aral) : null),
+    [projection]
+  );
   const alaskaRect = useMemo(() => {
     const b = (mapBounds as any).alaska;
     if (!b) return null;
@@ -619,6 +626,23 @@ export const GeoMapCanvas: React.FC<GeoMapCanvasProps> = ({
         )}
 
         {/* 2f. High-Res East & Southeast Asia Overlay */}
+        {aralRect && scale > 520 && centerLon > 46 && centerLon < 79 && centerLat > 32 && centerLat < 56 && (
+          <Img
+            src={staticFile(isVintage ? "maps/aral_vintage_hires.jpg" : "maps/aral_satellite_hires.jpg")}
+            style={{
+              position: "absolute",
+              left: aralRect.left,
+              top: aralRect.top,
+              width: aralRect.width,
+              height: aralRect.height,
+              maxWidth: "none",
+              pointerEvents: "none",
+              WebkitMaskImage: FEATHER_MASK,
+              WebkitMaskComposite: "source-in",
+              maskComposite: "intersect",
+            }}
+          />
+        )}
         {eastAsiaRect && scale > 380 && centerLon > 72 && centerLon < 152 && centerLat > -5 && centerLat < 58 && (
           <Img
             src={staticFile(isVintage ? "maps/east_asia_vintage_hires.jpg" : "maps/east_asia_satellite_hires.jpg")}

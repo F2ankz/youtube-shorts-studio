@@ -145,7 +145,15 @@ export type SpriteName =
   | "ch_reactor_ruin"
   | "ch_pripyat_ferris"
   | "ch_radiation_cloud"
-  | "ch_sarcophagus_arch";
+  | "ch_sarcophagus_arch"
+  | "ar_soviet_planner"
+  | "ar_stranded_captain"
+  | "ar_bioweapon_scientist"
+  | "ar_kazakh_engineer"
+  | "ar_rusted_ship"
+  | "ar_cotton_harvest"
+  | "ar_biohazard_drum"
+  | "ar_kokaral_dam";
 
 interface StudioSpriteProps {
   name: SpriteName;

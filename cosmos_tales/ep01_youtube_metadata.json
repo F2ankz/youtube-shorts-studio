@@ -1,0 +1,45 @@
+{
+  "episodeId": "ep01_multiverse_cosmic_zoom",
+  "channel": "cosmos_tales",
+  "durationSeconds": 150.8,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "voiceProfile": "voice_sej8utdhif7n (Frank Thai World Storyteller EP.06 1.000x Untouched)",
+  "youtube_title": "จักรวาลอายุแค่ 1.38 หมื่นล้านปี แต่ทำไมกว้างตั้ง 9.3 หมื่นล้านปีแสง?! ซูมจากโลกสู่ “มัลติเวิร์ส 4 ระดับ” 🌌🤯🪐",
+  "youtube_description": "รู้ไหมครับว่าจักรวาลเรามีอายุเพียง 13,800 ล้านปี แต่ขนาดที่เรามองเห็นกลับกว้างถึง 93,000 ล้านปีแสง?!\n\nใน EP.01 นี้ เราจะยิงกล้องซูมออกจากระบบสุริยะ ทะลุดาวเคราะห์นอกระบบกว่า 6,400 ดวง (อย่างดาวฝนเศษแก้ว HD 189733 b), หลุมดำยักษ์ Phoenix A* ที่ใหญ่กว่าระบบสุริยะ 100 เท่า, อัปเดตงานวิจัยปี 2025 ที่บอกว่าทางช้างเผือกกับแอนโดรเมดาเหลือโอกาสชน 50/50, โครงสร้างยักษ์ Quipu (1,400 ล้านปีแสง) และ Boötes Void จนทะลุขอบฟ้าแสงเข้าสู่ “มัลติเวิร์ส 4 ระดับ” ตามกรอบฟิสิกส์ของ Max Tegmark!\n\n📌 หมายเหตุความถูกต้องทางวิทยาศาสตร์:\n• ข้อมูลดาวเคราะห์นอกระบบ (6,473+ ดวง), กาแล็กซีแอนโดรเมดา (Nature Astronomy 2025), โครงสร้างยักษ์ Quipu (2025) และขนาดจักรวาลที่สังเกตได้ (93,000 ล้านปีแสง) เป็นข้อมูลจากการสังเกตการณ์และแบบจำลองมาตรฐานปัจจุบัน\n• แนวคิดมัลติเวิร์สระดับ 1–4 เป็นสมมติฐานทางฟิสิกส์ทฤษฎีและคณิตศาสตร์ที่ยังไม่มีหลักฐานพิสูจน์โดยตรงในปัจจุบัน\n\n🛰️ เครดิตภาพอวกาศจริง (Public Domain / CC):\n• Earthrise: NASA / GSFC Lunar Reconnaissance Orbiter (LRO)\n• Andromeda Galaxy (M31) & Deep Field Galaxies: NASA / ESA Hubble Space Telescope\n• Exoplanet Data: NASA Exoplanet Archive\n\n#จักรวาล #ดาราศาสตร์ #มัลติเวิร์ส #อวกาศ #หลุมดำ #กาแล็กซี #วิทยาศาสตร์ #สารคดีอวกาศ #ฟิสิกส์ #Multiverse",
+  "pinned_comment": "ถ้าทฤษฎีมัลติเวิร์สเป็นจริง และมี “ตัวคุณอีกคน” อยู่ในจักรวาลคู่ขนานตอนนี้... คุณคิดว่าชีวิตเขาตัดสินใจต่างจากคุณเรื่องไหนมากที่สุดครับ? คอมเมนต์คุยกันได้เลย! 🌌👇 (ตอนหน้าอยากให้เจาะลึกดาวเคราะห์ฝนแก้ว HD 189733 b หรือหลุมดำ Phoenix A* ก่อน บอกกันได้นะครับ!)",
+  "tags": [
+    "จักรวาล",
+    "ดาราศาสตร์",
+    "มัลติเวิร์ส",
+    "มัลติเวิร์ส 4 ระดับ",
+    "อวกาศ",
+    "หลุมดำ",
+    "Phoenix A",
+    "HD 189733 b",
+    "กาแล็กซีแอนโดรเมดา",
+    "Quipu Superstructure",
+    "Bootes Void",
+    "เส้นใยจักรวาล",
+    "Max Tegmark",
+    "สารคดีอวกาศ",
+    "วิทยาศาสตร์จักรวาล"
+  ],
+  "fact_check_audit": {
+    "tier_1_2_verified": [
+      "Age of universe ~13.8 Gyr vs Observable diameter ~93 Gly (comoving expansion)",
+      "Sun = 99.86% of Solar System mass",
+      "Confirmed exoplanets = 6,473 live from NASA Exoplanet Archive (2026)",
+      "HD 189733 b at 64.5 ly with supersonic silicate glass rain",
+      "Phoenix A* calorimetric estimate ~100B solar masses (~100x Solar System event horizon)",
+      "Milky Way–Andromeda 50/50 merger chance in 10 Gyr (Sawala et al., Nature Astronomy 2025)",
+      "Quipu Superstructure ~1.3–1.4 Gly (Bohringer et al., 2025) & Bootes Void ~330 Mly"
+    ],
+    "tier_3_4_explicitly_hedged": [
+      "Multiverse Level 1 (Beyond Cosmic Horizon infinite atom repetition)",
+      "Multiverse Level 2 (Eternal Inflation bubble universes & String Landscape)",
+      "Multiverse Level 3 (Many-Worlds quantum decoherence branching)",
+      "Multiverse Level 4 (Mathematical Universe Hypothesis)"
+    ]
+  }
+}
