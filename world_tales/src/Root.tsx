@@ -15,6 +15,11 @@ import { Ep12SiamSurvivalShort, Ep12Thumbnail } from "./Ep12SiamSurvivalShort";
 import { Ep13JapanTsunamiShort, Ep13Thumbnail } from "./Ep13JapanTsunamiShort";
 import { Ep14ChernobylShort, Ep14Thumbnail } from "./Ep14ChernobylShort";
 import { Ep15AralSeaShort, Ep15Thumbnail } from "./Ep15AralSeaShort";
+import { Ep16SeriThaiShort, Ep16Thumbnail } from "./Ep16SeriThaiShort";
+import { Ep17ThamLuangShort, Ep17Thumbnail } from "./Ep17ThamLuangShort";
+import { Ep18TaksinReconquestShort, Ep18Thumbnail } from "./Ep18TaksinReconquestShort";
+import { Ep19Ayutthaya1688Short, Ep19Thumbnail } from "./Ep19Ayutthaya1688Short";
+import { Ep20ColdWarBorderShort, Ep20Thumbnail } from "./Ep20ColdWarBorderShort";
 import timelineEp01 from "./ep01_timeline.json";
 import timelineEp02 from "./ep02_timeline.json";
 import timelineEp03 from "./ep03_timeline.json";
@@ -30,10 +35,60 @@ import timelineEp12 from "./ep12_timeline.json";
 import timelineEp13 from "./ep13_timeline.json";
 import timelineEp14 from "./ep14_timeline.json";
 import timelineEp15 from "./ep15_timeline.json";
+import timelineEp16 from "./ep16_timeline.json";
+import timelineEp17 from "./ep17_timeline.json";
+import timelineEp18 from "./ep18_timeline.json";
+import timelineEp19 from "./ep19_timeline.json";
+import timelineEp20 from "./ep20_timeline.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="Ep20ColdWarBorderShort"
+        component={Ep20ColdWarBorderShort}
+        durationInFrames={timelineEp20.totalFrames}
+        fps={timelineEp20.fps}
+        width={1080}
+        height={1920}
+      />
+      <Still id="Ep20Thumbnail" component={Ep20Thumbnail} width={1080} height={1920} />
+      <Composition
+        id="Ep19Ayutthaya1688Short"
+        component={Ep19Ayutthaya1688Short}
+        durationInFrames={timelineEp19.totalFrames}
+        fps={timelineEp19.fps}
+        width={1080}
+        height={1920}
+      />
+      <Still id="Ep19Thumbnail" component={Ep19Thumbnail} width={1080} height={1920} />
+      <Composition
+        id="Ep18TaksinReconquestShort"
+        component={Ep18TaksinReconquestShort}
+        durationInFrames={timelineEp18.totalFrames}
+        fps={timelineEp18.fps}
+        width={1080}
+        height={1920}
+      />
+      <Still id="Ep18Thumbnail" component={Ep18Thumbnail} width={1080} height={1920} />
+      <Composition
+        id="Ep17ThamLuangShort"
+        component={Ep17ThamLuangShort}
+        durationInFrames={timelineEp17.totalFrames}
+        fps={timelineEp17.fps}
+        width={1080}
+        height={1920}
+      />
+      <Still id="Ep17Thumbnail" component={Ep17Thumbnail} width={1080} height={1920} />
+      <Composition
+        id="Ep16SeriThaiShort"
+        component={Ep16SeriThaiShort}
+        durationInFrames={timelineEp16.totalFrames}
+        fps={timelineEp16.fps}
+        width={1080}
+        height={1920}
+      />
+      <Still id="Ep16Thumbnail" component={Ep16Thumbnail} width={1080} height={1920} />
       <Composition
         id="Ep15AralSeaShort"
         component={Ep15AralSeaShort}

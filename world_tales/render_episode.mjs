@@ -25,6 +25,11 @@ const EPISODES = {
   ep13: { comp: "Ep13JapanTsunamiShort", thumb: "Ep13Thumbnail", slug: "ep13_japan_tsunami_2011", wav: "ep13_japan_tsunami_2011_master.wav" },
   ep14: { comp: "Ep14ChernobylShort", thumb: "Ep14Thumbnail", slug: "ep14_chernobyl_1986", wav: "ep14_chernobyl_1986_master.wav" },
   ep15: { comp: "Ep15AralSeaShort", thumb: "Ep15Thumbnail", slug: "ep15_aral_sea_vanished", wav: "ep15_aral_sea_vanished_master.wav" },
+  ep16: { comp: "Ep16SeriThaiShort", thumb: "Ep16Thumbnail", slug: "ep16_seri_thai_ww2", wav: "ep16_seri_thai_ww2_master.wav" },
+  ep17: { comp: "Ep17ThamLuangShort", thumb: "Ep17Thumbnail", slug: "ep17_tham_luang_18days", wav: "ep17_tham_luang_18days_master.wav" },
+  ep18: { comp: "Ep18TaksinReconquestShort", thumb: "Ep18Thumbnail", slug: "ep18_taksin_7months_reconquest", wav: "ep18_taksin_7months_reconquest_master.wav" },
+  ep19: { comp: "Ep19Ayutthaya1688Short", thumb: "Ep19Thumbnail", slug: "ep19_ayutthaya_1688_siege", wav: "ep19_ayutthaya_1688_siege_master.wav" },
+  ep20: { comp: "Ep20ColdWarBorderShort", thumb: "Ep20Thumbnail", slug: "ep20_coldwar_thailand_frontline", wav: "ep20_coldwar_thailand_frontline_master.wav" },
 };
 
 function findFfmpeg() {
@@ -120,4 +125,6 @@ if (!stillOnly) {
   console.log(`VIDEO DONE: ${outMp4}`);
 }
 
-fs.rmSync(tempDir, { recursive: true, force: true });
+try {
+  fs.rmSync(tempDir, { recursive: true, force: true });
+} catch {}

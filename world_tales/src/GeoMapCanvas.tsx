@@ -79,6 +79,12 @@ export const COUNTRY_IDS = {
   TAIWAN: ["158"],
   THAILAND: ["764"],
   MYANMAR: ["104"],
+  VIETNAM: ["704"],
+  CAMBODIA: ["116"],
+  LAOS: ["418"],
+  MALAYSIA: ["458"],
+  AUSTRALIA: ["036"],
+  INDIA_SINGLE: ["356"],
   BRITISH_BURMA_INDIA: ["356", "104", "050"],
   BRITISH_MALAYA: ["458", "702"],
   FRENCH_INDOCHINA: ["704", "116", "418"],
@@ -376,6 +382,10 @@ export const GeoMapCanvas: React.FC<GeoMapCanvasProps> = ({
     () => ((mapBounds as any).aral ? projectBounds((mapBounds as any).aral) : null),
     [projection]
   );
+  const thailandRect = useMemo(
+    () => ((mapBounds as any).thailand ? projectBounds((mapBounds as any).thailand) : null),
+    [projection]
+  );
   const alaskaRect = useMemo(() => {
     const b = (mapBounds as any).alaska;
     if (!b) return null;
@@ -671,6 +681,25 @@ export const GeoMapCanvas: React.FC<GeoMapCanvasProps> = ({
               top: indochinaRect.top,
               width: indochinaRect.width,
               height: indochinaRect.height,
+              maxWidth: "none",
+              pointerEvents: "none",
+              WebkitMaskImage: FEATHER_MASK,
+              WebkitMaskComposite: "source-in",
+              maskComposite: "intersect",
+            }}
+          />
+        )}
+
+        {/* 2f-3. Ultra-High-Res z=7 Kingdom of Thailand Close-Up Overlay */}
+        {thailandRect && scale > 1750 && centerLon > 95 && centerLon < 109 && centerLat > 4 && centerLat < 22 && (
+          <Img
+            src={staticFile(isVintage ? "maps/thailand_vintage_hires.jpg" : "maps/thailand_satellite_hires.jpg")}
+            style={{
+              position: "absolute",
+              left: thailandRect.left,
+              top: thailandRect.top,
+              width: thailandRect.width,
+              height: thailandRect.height,
               maxWidth: "none",
               pointerEvents: "none",
               WebkitMaskImage: FEATHER_MASK,
