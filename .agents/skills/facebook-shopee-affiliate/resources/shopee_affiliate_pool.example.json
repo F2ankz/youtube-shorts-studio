@@ -1,0 +1,21 @@
+[
+  {
+    "id": "example_item_001",
+    "item_id": "28923494100",
+    "shop_id": "960977741",
+    "title": "ตัวอย่างสินค้าแนะนำบน Shopee (แก้ไขหรือซิงก์จาก Chrome Extension)",
+    "price": 299.0,
+    "original_price": 499.0,
+    "discount": "40%",
+    "commission_rate": 12.0,
+    "commission_amount": 35.88,
+    "sold": 1500,
+    "rating": 4.9,
+    "shop_name": "Official Store",
+    "shop_badge": "Shopee Mall",
+    "affiliate_url": "https://s.shopee.co.th/example_short_code",
+    "product_url": "https://shopee.co.th/product/960977741/28923494100",
+    "image_url": "",
+    "used_count": 0
+  }
+]
