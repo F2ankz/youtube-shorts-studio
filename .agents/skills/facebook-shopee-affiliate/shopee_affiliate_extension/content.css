@@ -1,0 +1,164 @@
+/* Floating Control Panel on affiliate.shopee.co.th */
+#shopee-ext-floating-panel {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 2147483640;
+  width: 330px;
+  background: #181a20;
+  color: #f5f6f8;
+  border: 1.5px solid #ee4d2d;
+  border-radius: 14px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  font-family: "Kanit", "Prompt", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  overflow: hidden;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+#shopee-ext-floating-panel.minimized {
+  width: 220px;
+}
+
+#shopee-ext-floating-panel.minimized .sae-body {
+  display: none;
+}
+
+.sae-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  background: linear-gradient(135deg, #ee4d2d 0%, #ff7337 100%);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 13.5px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.sae-header-title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.sae-badge-count {
+  background: #ffffff;
+  color: #ee4d2d;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.sae-toggle-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: #fff;
+  border-radius: 6px;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sae-body {
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sae-status {
+  background: #23262f;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  color: #cbd5e1;
+  border-left: 3px solid #ee4d2d;
+  line-height: 1.4;
+}
+
+.sae-grid-btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+
+.sae-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  transition: filter 0.15s ease, transform 0.1s ease;
+  font-family: inherit;
+}
+
+.sae-btn:hover {
+  filter: brightness(1.1);
+}
+
+.sae-btn:active {
+  transform: scale(0.98);
+}
+
+.sae-btn-primary {
+  background: #ee4d2d;
+  color: #ffffff;
+}
+
+.sae-btn-secondary {
+  background: #2b303c;
+  color: #f1f5f9;
+  border: 1px solid #3b4252;
+}
+
+.sae-btn-accent {
+  background: #10b981;
+  color: #ffffff;
+}
+
+.sae-btn-warning {
+  background: #f59e0b;
+  color: #111827;
+}
+
+.sae-btn-danger {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+.sae-btn-full {
+  grid-column: 1 / -1;
+}
+
+.sae-subid-row {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.sae-input {
+  flex: 1;
+  background: #23262f;
+  border: 1px solid #3b4252;
+  border-radius: 6px;
+  padding: 6px 9px;
+  color: #ffffff;
+  font-size: 12px;
+  outline: none;
+}
+
+.sae-input:focus {
+  border-color: #ee4d2d;
+}

@@ -1,0 +1,61 @@
+{
+  "manifest_version": 3,
+  "name": "Shopee Affiliate Product Extractor (TH)",
+  "version": "1.0.0",
+  "description": "ดึงข้อมูลสินค้า ค่าคอมมิชชัน ยอดขาย รูปภาพ และสร้างลิงก์ Affiliate จากหน้า affiliate.shopee.co.th/offer/product_offer พร้อมส่งออก CSV, JSON และ Story Bundle สำหรับทำคลิป Shorts",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "downloads",
+    "scripting",
+    "clipboardWrite"
+  ],
+  "host_permissions": [
+    "https://affiliate.shopee.co.th/*",
+    "https://*.shopee.co.th/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Shopee Affiliate Extractor",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://affiliate.shopee.co.th/*",
+        "https://*.shopee.co.th/*"
+      ],
+      "js": [
+        "page_hook.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://affiliate.shopee.co.th/*",
+        "https://*.shopee.co.th/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle",
+      "world": "ISOLATED"
+    }
+  ]
+}

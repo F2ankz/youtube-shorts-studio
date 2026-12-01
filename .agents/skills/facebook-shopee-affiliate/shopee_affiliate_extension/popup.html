@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>Shopee Affiliate Product Extractor</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="top-header">
+    <div class="brand">
+      <img src="icon48.png" alt="Logo" class="brand-icon" />
+      <div>
+        <h1>Shopee Affiliate Extractor</h1>
+        <p class="subtitle">ดึงสินค้า ค่าคอมฯ และลิงก์จาก Product Offer</p>
+      </div>
+    </div>
+    <div class="header-right">
+      <span class="count-pill" id="total-count-pill">0 รายการ</span>
+      <button class="btn-open-offer" id="btn-open-offer" title="เปิดหน้า Product Offer">
+        🌐 เปิดหน้า Offer
+      </button>
+    </div>
+  </header>
+
+  <section class="action-bar">
+    <div class="action-row">
+      <button class="btn btn-primary" id="btn-scan-page">🔍 ดึงสินค้าหน้านี้</button>
+      <button class="btn btn-warning" id="btn-auto-collect">⚡ เลื่อนดึงอัตโนมัติ</button>
+      <button class="btn btn-accent" id="btn-gen-links">🔗 สร้าง Short Link</button>
+    </div>
+    <div class="subid-filter-row">
+      <div class="input-group">
+        <label for="subid-input">SubID:</label>
+        <input type="text" id="subid-input" placeholder="youtubeshorts, reelpost" value="youtubeshorts" />
+      </div>
+      <div class="input-group">
+        <label for="min-comm-input">คอมขั้นต่ำ (%):</label>
+        <input type="number" id="min-comm-input" placeholder="0" min="0" max="100" step="0.5" value="0" />
+      </div>
+    </div>
+    <div class="search-sort-row">
+      <input type="text" id="search-input" class="search-box" placeholder="🔎 ค้นหาชื่อสินค้า หรือชื่อร้าน..." />
+      <select id="sort-select" class="sort-box">
+        <option value="comm_amt_desc">เรียง: ค่าคอม (฿) สูงสุด</option>
+        <option value="comm_rate_desc">เรียง: อัตราค่าคอม (%) สูงสุด</option>
+        <option value="price_asc">เรียง: ราคาต่ำ → สูง</option>
+        <option value="price_desc">เรียง: ราคาสูง → ต่ำ</option>
+        <option value="latest">เรียง: ดึงล่าสุด</option>
+      </select>
+    </div>
+  </section>
+
+  <div class="status-banner" id="status-banner">
+    💡 เปิดหน้า <b>affiliate.shopee.co.th/offer/product_offer</b> แล้วกด <b>"ดึงสินค้าหน้านี้"</b>
+  </div>
+
+  <div class="selection-bar">
+    <label class="checkbox-label">
+      <input type="checkbox" id="select-all-checkbox" checked />
+      <span>เลือกทั้งหมด (<span id="selected-count">0</span> รายการ)</span>
+    </label>
+    <button class="btn-text-danger" id="btn-clear-all">🗑️ ล้างข้อมูลทั้งหมด</button>
+  </div>
+
+  <main class="product-list" id="product-list">
+    <div class="empty-state">ยังไม่มีข้อมูลสินค้า กดปุ่ม "🔍 ดึงสินค้าหน้านี้" เพื่อเริ่มเก็บข้อมูล</div>
+  </main>
+
+  <footer class="export-footer">
+    <button class="btn btn-primary" id="btn-save-reel-pool" title="บันทึกเข้าคลังให้ระบบโพสต์ Reel ดึงลิงก์ไปใส่อัตโนมัติทุกโพสต์">📲 บันทึกคลังโพสต์ Reel</button>
+    <button class="btn btn-secondary" id="btn-export-csv">📥 CSV</button>
+    <button class="btn btn-secondary" id="btn-export-json">📥 JSON</button>
+    <button class="btn btn-accent" id="btn-export-shorts">🎬 Shorts</button>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
