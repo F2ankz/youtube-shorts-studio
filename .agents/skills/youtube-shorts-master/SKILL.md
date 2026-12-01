@@ -19,8 +19,8 @@ description: สกิลหลักครบวงจรสำหรับส�
 5. **[`human-shorts-commentator`](../human-shorts-commentator/SKILL.md)** — สูตรทำคลิปพากย์ขยี้จังหวะคลิปไวรัล/ฟุตบอลแบบต่อเนื่องไร้รอยต่อ (`Single-Take Human Voice` + `gemini-3.5-transcribe` ซับระดับคำ)
 6. **[`flow-mcp`](../flow-mcp/SKILL.md)** — สกิลเชื่อมต่อ Google Flow (Veo / Imagen) ผ่าน Local MCP Server สำหรับเจนภาพและวิดีโอหลายฉากต่อเนื่อง
 7. **[`video-editing`](../video-editing/SKILL.md)** & **[`media-use`](../media-use/SKILL.md)** — ไปป์ไลน์ตัดต่อฟุตเทจจริงด้วย FFmpeg + Remotion และการจัดการสื่อประกอบ
-8. **[`thai-cosmos-explainer`](../thai-cosmos-explainer/SKILL.md)** — สูตรผลิตสารคดีจักรวาล ดาวเคราะห์ ดาวเคราะห์นอกระบบ หลุมดำ กาแล็กซี และมัลติเวิร์ส พร้อมคลังความรู้ 9 โมดูลอัปเดตปี 2026 + สคริปต์ดึงภาพจริง NASA/Exoplanet Archive (`nasa_media_fetcher.py`)
-9. **[`cosmos-expert-council`](../cosmos-expert-council/SKILL.md)** & **[`astropy`](../astropy/SKILL.md)** — สภาผู้เชี่ยวชาญดาราศาสตร์/จักรวาลวิทยา/ทฤษฎีสตริง 8 สาขาสำหรับ Fact-Check ระดับงานวิจัย + เครื่องมือคำนวณฟิสิกส์ดาราศาสตร์ด้วย Astropy
+8. **[`facebook-shopee-affiliate`](../facebook-shopee-affiliate/SKILL.md)** — สกิลเชื่อมต่อเพจ Facebook (Meta Graph API v21.0), โพสต์คลิป Reels อัตโนมัติ และปักตะกร้า/ลิงก์สินค้า Shopee Affiliate ลงทั้งแคปชันและคอมเมนต์แรก พร้อม Chrome/Edge Extension
+9. **[`facebook-ai-automation`](../facebook-ai-automation/SKILL.md)** — สกิล AI ตอบคอมเมนต์เพจ Facebook, ซ่อนสแปม, ตอบแชทอินบ็อกซ์ และทักแชทส่งพิกัดสินค้าอัตโนมัติ (Private Reply)
 
 ---
 
